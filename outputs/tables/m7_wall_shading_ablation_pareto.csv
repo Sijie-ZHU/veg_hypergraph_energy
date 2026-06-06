@@ -1,0 +1,5 @@
+﻿model_id,model,split,n_true_pareto,n_pred_pareto,intersection_count,pareto_precision,pareto_recall,pareto_f1
+M7,Current M7,test,18,19,15,0.7894736842105263,0.8333333333333334,0.8108108108108109
+M7+Wall,Current M7 + opaque-wall shading,test,18,20,15,0.75,0.8333333333333334,0.7894736842105262
+M7-noZone,Current M7 without zone shading,test,18,18,15,0.8333333333333334,0.8333333333333334,0.8333333333333334
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,test,18,19,15,0.7894736842105263,0.8333333333333334,0.8108108108108109

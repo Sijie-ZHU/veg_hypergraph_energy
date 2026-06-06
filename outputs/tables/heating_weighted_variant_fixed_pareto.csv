@@ -1,0 +1,5 @@
+﻿feature_set,feature_label,pareto_precision,pareto_recall,pareto_f1
+M6_representative_raytrace,M6 representative ray-traced HG,0.8235294117647058,0.7777777777777778,0.7999999999999999
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,0.8333333333333334,0.8333333333333334,0.8333333333333334
+M7_heating_plus,M7-heating+,0.8333333333333334,0.8333333333333334,0.8333333333333334
+M7_multiscale_heating_plus,M7 multi-scale heating+,0.7894736842105263,0.8333333333333334,0.8108108108108109

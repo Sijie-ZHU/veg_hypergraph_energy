@@ -1,0 +1,160 @@
+{
+  "description": "First-version dynamic hypergraph data using cumulative geometric-potential tree-window-zone-time weights.",
+  "source_idf_relative": "data\\prototype\\medium_office_base.idf",
+  "layout_count": 618,
+  "node_count": 171,
+  "node_counts_by_type": {
+    "tree": 68,
+    "window": 78,
+    "facade": 4,
+    "zone": 15,
+    "time_group": 6
+  },
+  "static_edge_count": 78,
+  "tree_window_time_potential_edge_count": 3292,
+  "layout_tree_activation_count": 6084,
+  "layout_dynamic_hyperedge_count": 287715,
+  "dynamic_edge_counts_by_time_group": {
+    "cooling_daytime": 49734,
+    "summer_afternoon": 49083,
+    "peak_cooling_hours": 49083,
+    "heating_daytime": 46500,
+    "winter_sunny_hours": 45363,
+    "occupied_hours": 47952
+  },
+  "dynamic_edge_counts_by_facade": {
+    "South": 88668,
+    "North": 72231,
+    "West": 67167,
+    "East": 59649
+  },
+  "weight_energy_correlations": [
+    {
+      "weight_feature": "total_weight",
+      "target_metric": "annual_total_hvac_kwh_pct_change",
+      "pearson_r": -0.9419842269227848,
+      "interpretation": "higher potential weight should reduce total HVAC"
+    },
+    {
+      "weight_feature": "weight_time_cooling_daytime",
+      "target_metric": "annual_cooling_kwh_pct_change",
+      "pearson_r": -0.964552896629591,
+      "interpretation": "cooling-time weight vs annual cooling"
+    },
+    {
+      "weight_feature": "weight_time_peak_cooling_hours",
+      "target_metric": "peak_cooling_kw_pct_change",
+      "pearson_r": -0.827797568137041,
+      "interpretation": "peak-time weight vs peak cooling"
+    },
+    {
+      "weight_feature": "weight_time_heating_daytime",
+      "target_metric": "annual_heating_kwh_pct_change",
+      "pearson_r": 0.9583286296428616,
+      "interpretation": "heating-time weight vs heating penalty"
+    },
+    {
+      "weight_feature": "weight_time_winter_sunny_hours",
+      "target_metric": "annual_heating_kwh_pct_change",
+      "pearson_r": 0.9689087175493892,
+      "interpretation": "winter-sunny weight vs heating penalty"
+    },
+    {
+      "weight_feature": "weight_facade_south",
+      "target_metric": "annual_heating_kwh_pct_change",
+      "pearson_r": 0.921024674148518,
+      "interpretation": "south weight vs heating penalty"
+    },
+    {
+      "weight_feature": "weight_facade_west",
+      "target_metric": "peak_cooling_kw_pct_change",
+      "pearson_r": -0.671635889030823,
+      "interpretation": "west weight vs peak cooling"
+    }
+  ],
+  "tree_model": {
+    "height_m": 9.0,
+    "crown_bottom_m": 2.5,
+    "crown_diameter_m": 6.0,
+    "energyplus_geometry": "crossed two vertical ellipse faces"
+  },
+  "overlap_sensitivity_weight": "For active edges sharing the same layout, window, and time group, single-tree geometric factors g_i are combined as 1 - product(1 - g_i). The resulting saturation weight is written as overlap_corrected_weight and overlap_corrected_total_weight for sensitivity analysis only.",
+  "edge_weight_formula": "weight = window_area_m2 * geometric_factor * orientation_time_factor * (1 - tree_transmittance) * SHGC",
+  "overlap_sensitivity_formula": "overlap_corrected_window_time_weight = window_area_m2 * orientation_time_factor * (1 - tree_transmittance) * SHGC * (1 - product_i(1 - geometric_factor_i))",
+  "geometric_factor_formula": "lateral_alignment * distance_factor * vertical_reach_factor",
+  "edge_weight_threshold": 0.0025,
+  "time_groups": [
+    {
+      "time_group_id": "cooling_daytime",
+      "label": "Cooling season daytime",
+      "season": "cooling",
+      "tree_transmittance": 0.15,
+      "orientation_factor": {
+        "South": 0.7,
+        "East": 0.55,
+        "West": 0.7,
+        "North": 0.05
+      }
+    },
+    {
+      "time_group_id": "summer_afternoon",
+      "label": "Summer afternoon",
+      "season": "cooling",
+      "tree_transmittance": 0.15,
+      "orientation_factor": {
+        "South": 0.45,
+        "East": 0.08,
+        "West": 1.0,
+        "North": 0.03
+      }
+    },
+    {
+      "time_group_id": "peak_cooling_hours",
+      "label": "Peak cooling hours",
+      "season": "cooling",
+      "tree_transmittance": 0.15,
+      "orientation_factor": {
+        "South": 0.55,
+        "East": 0.25,
+        "West": 0.9,
+        "North": 0.03
+      }
+    },
+    {
+      "time_group_id": "heating_daytime",
+      "label": "Heating season daytime",
+      "season": "heating",
+      "tree_transmittance": 0.6,
+      "orientation_factor": {
+        "South": 1.0,
+        "East": 0.45,
+        "West": 0.45,
+        "North": 0.05
+      }
+    },
+    {
+      "time_group_id": "winter_sunny_hours",
+      "label": "Winter sunny hours",
+      "season": "heating",
+      "tree_transmittance": 0.6,
+      "orientation_factor": {
+        "South": 1.0,
+        "East": 0.35,
+        "West": 0.35,
+        "North": 0.03
+      }
+    },
+    {
+      "time_group_id": "occupied_hours",
+      "label": "Annual occupied hours",
+      "season": "annual",
+      "tree_transmittance": 0.35,
+      "orientation_factor": {
+        "South": 0.55,
+        "East": 0.45,
+        "West": 0.45,
+        "North": 0.04
+      }
+    }
+  ]
+}

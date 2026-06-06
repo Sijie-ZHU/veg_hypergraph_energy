@@ -1,0 +1,5 @@
+﻿feature_set,feature_label,n_numeric_features,n_categorical_features
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,184,2
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",292,2
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",292,2
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,316,2

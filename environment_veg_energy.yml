@@ -1,0 +1,12 @@
+name: veg_energy
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy=1.26
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - joblib

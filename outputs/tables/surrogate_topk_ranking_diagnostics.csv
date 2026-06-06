@@ -1,0 +1,109 @@
+﻿split,feature_set,target,target_label,n_samples,spearman_rho,top5_overlap,top10_overlap,top20_overlap
+validation,conventional_counts,annual_cooling_kwh_pct_change,Cooling,96,0.970740640260445,0.8,0.8,0.8
+validation,conventional_counts,annual_heating_kwh_pct_change,Heating,96,0.9471378187737384,0.6,0.8,0.8
+validation,conventional_counts,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9712154096581661,0.8,0.7,0.8
+validation,conventional_counts,peak_cooling_kw_pct_change,Peak cooling,96,0.951342919153554,0.6,0.8,0.75
+validation,layout_geometry,annual_cooling_kwh_pct_change,Cooling,96,0.9847531199131849,0.8,1.0,0.9
+validation,layout_geometry,annual_heating_kwh_pct_change,Heating,96,0.9832338578404776,0.8,1.0,0.8
+validation,layout_geometry,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.985716223548562,0.8,0.9,0.9
+validation,layout_geometry,peak_cooling_kw_pct_change,Peak cooling,96,0.979395008138904,0.6,0.8,0.8
+validation,position_vector,annual_cooling_kwh_pct_change,Cooling,96,0.970360824742268,0.8,0.9,0.8
+validation,position_vector,annual_heating_kwh_pct_change,Heating,96,0.9761530113944655,1.0,0.8,0.9
+validation,position_vector,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9627916440586002,0.6,0.9,0.9
+validation,position_vector,peak_cooling_kw_pct_change,Peak cooling,96,0.9558193163320672,0.8,0.7,0.7
+validation,static_hypergraph_summary,annual_cooling_kwh_pct_change,Cooling,96,0.9864894194248508,0.8,0.9,0.9
+validation,static_hypergraph_summary,annual_heating_kwh_pct_change,Heating,96,0.9846852957135107,0.8,0.8,0.9
+validation,static_hypergraph_summary,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9853771025501898,1.0,0.8,0.8
+validation,static_hypergraph_summary,peak_cooling_kw_pct_change,Peak cooling,96,0.9689636462289746,0.8,0.7,0.85
+validation,dynamic_hypergraph_summary,annual_cooling_kwh_pct_change,Cooling,96,0.9878594682582746,1.0,0.9,0.9
+validation,dynamic_hypergraph_summary,annual_heating_kwh_pct_change,Heating,96,0.9851329354313619,0.8,0.8,0.9
+validation,dynamic_hypergraph_summary,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9869234943027673,1.0,0.8,0.9
+validation,dynamic_hypergraph_summary,peak_cooling_kw_pct_change,Peak cooling,96,0.9758952794357026,0.8,0.7,0.8
+validation,conventional_plus_static_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9877102550189907,0.8,0.9,0.9
+validation,conventional_plus_static_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9840884427563754,0.8,0.8,0.9
+validation,conventional_plus_static_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9879951166576234,0.8,0.8,0.9
+validation,conventional_plus_static_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9747693977211069,0.6,0.8,0.85
+validation,conventional_plus_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9870048833423766,0.8,0.9,0.95
+validation,conventional_plus_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9851329354313619,0.8,0.8,0.9
+validation,conventional_plus_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9861909929462832,0.8,0.8,0.9
+validation,conventional_plus_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9767634291915356,0.6,0.7,0.8
+validation,geometry_plus_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9900298426478569,0.8,1.0,0.95
+validation,geometry_plus_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9924986435160065,1.0,0.9,0.9
+validation,geometry_plus_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9906131307650569,0.8,0.8,0.95
+validation,geometry_plus_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9852007596310363,0.8,0.9,0.85
+validation,raytrace_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9932582745523603,0.8,0.9,1.0
+validation,raytrace_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9937194791101466,1.0,0.8,0.9
+validation,raytrace_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9935838307107976,0.8,0.8,0.95
+validation,raytrace_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9901519262072708,0.8,0.7,0.9
+test,conventional_counts,annual_cooling_kwh_pct_change,Cooling,96,0.9743624525230602,0.8,0.8,0.8
+test,conventional_counts,annual_heating_kwh_pct_change,Heating,96,0.9632799782962562,1.0,0.8,0.75
+test,conventional_counts,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9731551817688551,0.8,0.8,0.85
+test,conventional_counts,peak_cooling_kw_pct_change,Peak cooling,96,0.9526994031470429,0.4,0.9,0.8
+test,layout_geometry,annual_cooling_kwh_pct_change,Cooling,96,0.9842376559956592,0.8,0.8,0.8
+test,layout_geometry,annual_heating_kwh_pct_change,Heating,96,0.9868421052631579,0.8,0.8,0.85
+test,layout_geometry,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9824064026044492,0.8,0.8,0.95
+test,layout_geometry,peak_cooling_kw_pct_change,Peak cooling,96,0.9754340748779166,0.6,0.8,0.85
+test,position_vector,annual_cooling_kwh_pct_change,Cooling,96,0.9645957677699403,0.6,0.5,0.75
+test,position_vector,annual_heating_kwh_pct_change,Heating,96,0.9721920781334781,0.6,0.8,0.95
+test,position_vector,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9637140531741726,0.8,0.7,0.8
+test,position_vector,peak_cooling_kw_pct_change,Peak cooling,96,0.9718800868149756,0.8,0.8,0.85
+test,static_hypergraph_summary,annual_cooling_kwh_pct_change,Cooling,96,0.9798697775366251,1.0,0.7,0.85
+test,static_hypergraph_summary,annual_heating_kwh_pct_change,Heating,96,0.9899620184481823,1.0,0.9,0.95
+test,static_hypergraph_summary,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.981348345089528,1.0,0.8,0.85
+test,static_hypergraph_summary,peak_cooling_kw_pct_change,Peak cooling,96,0.960119370591427,0.8,0.8,0.85
+test,dynamic_hypergraph_summary,annual_cooling_kwh_pct_change,Cooling,96,0.9830439500813891,1.0,0.9,0.85
+test,dynamic_hypergraph_summary,annual_heating_kwh_pct_change,Heating,96,0.9907216494845361,0.8,0.7,0.9
+test,dynamic_hypergraph_summary,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9836408030385242,1.0,0.9,0.85
+test,dynamic_hypergraph_summary,peak_cooling_kw_pct_change,Peak cooling,96,0.9656266956049919,0.6,0.8,0.85
+test,conventional_plus_static_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9850379815518178,0.8,0.8,0.85
+test,conventional_plus_static_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9906673901247965,1.0,0.7,0.95
+test,conventional_plus_static_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9839120998372219,0.8,0.8,0.85
+test,conventional_plus_static_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9673765599565924,0.8,0.9,0.9
+test,conventional_plus_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9869641888225719,1.0,0.8,0.85
+test,conventional_plus_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9904910472056428,1.0,0.8,0.85
+test,conventional_plus_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9869777536625067,1.0,0.9,0.9
+test,conventional_plus_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9672816060770483,0.8,0.9,0.85
+test,geometry_plus_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9901790558871405,0.8,0.8,0.9
+test,geometry_plus_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9955914270211612,0.8,0.9,0.9
+test,geometry_plus_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9900569723277265,1.0,0.9,0.9
+test,geometry_plus_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9776315789473684,1.0,0.8,0.9
+test,raytrace_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,96,0.9918882257189364,1.0,0.9,0.9
+test,raytrace_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,96,0.9969886055344548,0.8,0.9,0.95
+test,raytrace_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,96,0.9904639175257733,1.0,0.9,0.85
+test,raytrace_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,96,0.9899484536082473,1.0,0.9,0.9
+typical_external,conventional_counts,annual_cooling_kwh_pct_change,Cooling,41,0.9491200701673412,0.8,0.7,0.9
+typical_external,conventional_counts,annual_heating_kwh_pct_change,Heating,41,0.9658056448715389,0.6,0.8,0.9
+typical_external,conventional_counts,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9595748533893057,0.8,0.8,0.95
+typical_external,conventional_counts,peak_cooling_kw_pct_change,Peak cooling,41,0.9526506157920148,0.8,0.8,0.95
+typical_external,layout_geometry,annual_cooling_kwh_pct_change,Cooling,41,0.9630662020905927,0.8,0.8,0.85
+typical_external,layout_geometry,annual_heating_kwh_pct_change,Heating,41,0.9674216027874567,0.8,0.9,0.95
+typical_external,layout_geometry,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9688153310104531,0.8,0.8,0.95
+typical_external,layout_geometry,peak_cooling_kw_pct_change,Peak cooling,41,0.9743902439024393,0.8,0.9,0.95
+typical_external,position_vector,annual_cooling_kwh_pct_change,Cooling,41,0.968466898954704,1.0,0.9,0.95
+typical_external,position_vector,annual_heating_kwh_pct_change,Heating,41,0.9768292682926832,0.8,1.0,0.95
+typical_external,position_vector,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.961672473867596,0.8,0.8,0.9
+typical_external,position_vector,peak_cooling_kw_pct_change,Peak cooling,41,0.9839721254355404,1.0,0.9,0.9
+typical_external,static_hypergraph_summary,annual_cooling_kwh_pct_change,Cooling,41,0.9708611011430536,0.6,0.9,0.95
+typical_external,static_hypergraph_summary,annual_heating_kwh_pct_change,Heating,41,0.9771737384796126,0.8,0.8,0.95
+typical_external,static_hypergraph_summary,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9728646727290823,0.8,0.7,0.95
+typical_external,static_hypergraph_summary,peak_cooling_kw_pct_change,Peak cooling,41,0.9597107897077632,1.0,0.8,0.95
+typical_external,dynamic_hypergraph_summary,annual_cooling_kwh_pct_change,Cooling,41,0.9708611011430536,0.6,0.9,0.95
+typical_external,dynamic_hypergraph_summary,annual_heating_kwh_pct_change,Heating,41,0.9815758535379029,0.8,0.9,0.9
+typical_external,dynamic_hypergraph_summary,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9738630571259904,0.8,0.8,0.95
+typical_external,dynamic_hypergraph_summary,peak_cooling_kw_pct_change,Peak cooling,41,0.9469924657268853,1.0,0.8,0.9
+typical_external,conventional_plus_static_hypergraph,annual_cooling_kwh_pct_change,Cooling,41,0.9794425087108016,0.8,0.9,0.9
+typical_external,conventional_plus_static_hypergraph,annual_heating_kwh_pct_change,Heating,41,0.9830567542754025,0.8,0.8,0.95
+typical_external,conventional_plus_static_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9782229965156796,0.8,0.8,0.95
+typical_external,conventional_plus_static_hypergraph,peak_cooling_kw_pct_change,Peak cooling,41,0.9573170731707318,0.8,0.8,0.95
+typical_external,conventional_plus_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,41,0.9775261324041813,1.0,0.9,0.9
+typical_external,conventional_plus_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,41,0.9864111498257843,0.8,0.9,0.95
+typical_external,conventional_plus_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9749128919860629,0.8,0.8,0.95
+typical_external,conventional_plus_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,41,0.956445993031359,1.0,0.9,0.95
+typical_external,geometry_plus_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,41,0.9804878048780491,1.0,0.9,0.9
+typical_external,geometry_plus_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,41,0.9879790940766552,0.8,0.9,0.95
+typical_external,geometry_plus_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9792682926829269,0.8,0.9,0.9
+typical_external,geometry_plus_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,41,0.9578397212543557,1.0,0.9,0.95
+typical_external,raytrace_dynamic_hypergraph,annual_cooling_kwh_pct_change,Cooling,41,0.9829268292682929,0.8,0.9,0.95
+typical_external,raytrace_dynamic_hypergraph,annual_heating_kwh_pct_change,Heating,41,0.9912891986062718,0.8,1.0,0.95
+typical_external,raytrace_dynamic_hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,41,0.9815331010452963,1.0,0.8,0.95
+typical_external,raytrace_dynamic_hypergraph,peak_cooling_kw_pct_change,Peak cooling,41,0.9717770034843207,0.8,0.9,0.95

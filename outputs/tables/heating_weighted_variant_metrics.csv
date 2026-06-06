@@ -1,0 +1,33 @@
+﻿feature_set,feature_label,target,target_label,split,n_samples,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M6_representative_raytrace,M6 representative ray-traced HG,annual_cooling_kwh_pct_change,Cooling,validation,96,97,2,0.06202285481886496,0.08378745933200274,0.9847222221235038,0.9
+M6_representative_raytrace,M6 representative ray-traced HG,annual_cooling_kwh_pct_change,Cooling,test,96,97,2,0.06829325728851925,0.08477534732115943,0.9847881528890499,0.9
+M6_representative_raytrace,M6 representative ray-traced HG,annual_heating_kwh_pct_change,Heating,validation,96,97,2,0.2375270170257119,0.3987083086564268,0.9766542108230221,0.8
+M6_representative_raytrace,M6 representative ray-traced HG,annual_heating_kwh_pct_change,Heating,test,96,97,2,0.2058495810426595,0.2782078104124643,0.9895696752522127,0.9
+M6_representative_raytrace,M6 representative ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,97,2,0.05512700353466302,0.07609089896825956,0.9850009753933144,0.8
+M6_representative_raytrace,M6 representative ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,97,2,0.06362313434458654,0.07954806659990084,0.9840455548204041,0.9
+M6_representative_raytrace,M6 representative ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,97,2,0.0855528441286962,0.1213202824939298,0.9765956083008912,0.7
+M6_representative_raytrace,M6 representative ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,test,96,97,2,0.09153080461577083,0.11369943430824593,0.9803783191158219,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,validation,96,184,2,0.0569030392983596,0.0795581097317632,0.9862256517085085,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,test,96,184,2,0.05441781484339898,0.06907691958003956,0.9899002942482148,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,validation,96,184,2,0.20943696351964594,0.33213458282557357,0.9837995833797537,0.8
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,test,96,184,2,0.2035556359184029,0.3477534073729238,0.9837032132766764,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,184,2,0.049674541140257655,0.06977454991739969,0.9873877760139096,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,184,2,0.04759750897667811,0.061711816301015916,0.9903980573825133,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,184,2,0.08409746351582177,0.11667834579497367,0.9783523349921462,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,test,96,184,2,0.07786940893321657,0.0962172618621075,0.985948406170333,0.9
+M7_heating_plus,M7-heating+,annual_cooling_kwh_pct_change,Cooling,validation,96,265,2,0.056875560696303486,0.08104907121546896,0.9857045367593132,0.9
+M7_heating_plus,M7-heating+,annual_cooling_kwh_pct_change,Cooling,test,96,265,2,0.05214278709899132,0.0674438136967827,0.9903722005229135,0.9
+M7_heating_plus,M7-heating+,annual_heating_kwh_pct_change,Heating,validation,96,265,2,0.20897159184102942,0.32161554048007696,0.9848095010582602,0.8
+M7_heating_plus,M7-heating+,annual_heating_kwh_pct_change,Heating,test,96,265,2,0.20873009732709424,0.3709332036032879,0.9814582545452943,0.9
+M7_heating_plus,M7-heating+,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,265,2,0.05100218970996398,0.07081879907742324,0.9870074408340291,0.9
+M7_heating_plus,M7-heating+,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,265,2,0.04683072615950889,0.06208579689047609,0.9902813270340068,0.9
+M7_heating_plus,M7-heating+,peak_cooling_kw_pct_change,Peak cooling,validation,96,265,2,0.08787655933057703,0.11875951816668084,0.9775731960831344,0.9
+M7_heating_plus,M7-heating+,peak_cooling_kw_pct_change,Peak cooling,test,96,265,2,0.07894674778710646,0.09822345602801658,0.9853563270043689,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,annual_cooling_kwh_pct_change,Cooling,validation,96,289,2,0.052652591367386196,0.07297374838717406,0.9884112803121577,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,annual_cooling_kwh_pct_change,Cooling,test,96,289,2,0.05049846994615483,0.06474376896933207,0.9911276482441045,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,annual_heating_kwh_pct_change,Heating,validation,96,289,2,0.19414711031000445,0.2974719579168537,0.987004588045113,0.8
+M7_multiscale_heating_plus,M7 multi-scale heating+,annual_heating_kwh_pct_change,Heating,test,96,289,2,0.1808463082624628,0.28005064295618937,0.9894310378617662,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,289,2,0.04716356728217444,0.06483567857202832,0.9891100544425196,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,289,2,0.047109065995467415,0.06149891274926711,0.9904641958127101,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,peak_cooling_kw_pct_change,Peak cooling,validation,96,289,2,0.08779725951708887,0.11792530359015178,0.9778871592596879,0.9
+M7_multiscale_heating_plus,M7 multi-scale heating+,peak_cooling_kw_pct_change,Peak cooling,test,96,289,2,0.07942717334791331,0.09765532274260659,0.9855252377279314,0.9

@@ -1,0 +1,49 @@
+﻿model_id,model,target,target_label,split,n_samples,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M7,Current M7,annual_cooling_kwh_pct_change,Cooling,validation,96,211,2,0.054097641110684276,0.07636946905113248,0.9873076601926393,0.9
+M7,Current M7,annual_cooling_kwh_pct_change,Cooling,test,96,211,2,0.05199013346067224,0.06623552262188867,0.9907140844190973,0.9
+M7,Current M7,annual_cooling_kwh_pct_change,Cooling,typical_external,41,211,2,0.14839467634410913,0.19935782162611768,0.9540428800901688,0.9
+M7,Current M7,annual_heating_kwh_pct_change,Heating,validation,96,211,2,0.17779774498524495,0.2659487660874619,0.9896129087542863,0.8
+M7,Current M7,annual_heating_kwh_pct_change,Heating,test,96,211,2,0.2040601144092223,0.33839647627968567,0.984568403531789,1.0
+M7,Current M7,annual_heating_kwh_pct_change,Heating,typical_external,41,211,2,0.45103432304496366,0.9105951903507308,0.9580337885429836,1.0
+M7,Current M7,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,211,2,0.0501577176173541,0.06865808605225679,0.9877881637325396,0.8
+M7,Current M7,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,211,2,0.04746765635982908,0.06285233650561063,0.9900398632144006,0.9
+M7,Current M7,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,211,2,0.13572202185850157,0.18712639146344182,0.9507752183224483,0.9
+M7,Current M7,peak_cooling_kw_pct_change,Peak cooling,validation,96,211,2,0.08623132187920009,0.11894599965366624,0.9775027096525226,0.9
+M7,Current M7,peak_cooling_kw_pct_change,Peak cooling,test,96,211,2,0.07819978933906833,0.09820921287241202,0.9853605735865857,0.9
+M7,Current M7,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,211,2,0.1688668061693211,0.25631019803819416,0.9413625504648488,0.9
+M7+Wall,Current M7 + opaque-wall shading,annual_cooling_kwh_pct_change,Cooling,validation,96,301,2,0.051428194253379404,0.07222762720108965,0.9886470468961106,1.0
+M7+Wall,Current M7 + opaque-wall shading,annual_cooling_kwh_pct_change,Cooling,test,96,301,2,0.04949373883728638,0.06390295885163151,0.9913565976229585,0.9
+M7+Wall,Current M7 + opaque-wall shading,annual_cooling_kwh_pct_change,Cooling,typical_external,41,301,2,0.14511411614072003,0.19805276817639433,0.9546426076124286,0.9
+M7+Wall,Current M7 + opaque-wall shading,annual_heating_kwh_pct_change,Heating,validation,96,301,2,0.17642791537103228,0.2597403264231601,0.9900922109496046,0.8
+M7+Wall,Current M7 + opaque-wall shading,annual_heating_kwh_pct_change,Heating,test,96,301,2,0.20982405448774819,0.353064285164556,0.9832016444237819,1.0
+M7+Wall,Current M7 + opaque-wall shading,annual_heating_kwh_pct_change,Heating,typical_external,41,301,2,0.4488048273313063,0.8786720452431183,0.9609246677259188,1.0
+M7+Wall,Current M7 + opaque-wall shading,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,301,2,0.04716065056708096,0.06609620520223654,0.988682496450365,0.9
+M7+Wall,Current M7 + opaque-wall shading,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,301,2,0.04395907843352235,0.059249653043001865,0.9911489647209322,0.9
+M7+Wall,Current M7 + opaque-wall shading,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,301,2,0.13482498862910558,0.18581624865421015,0.9514620880744858,0.9
+M7+Wall,Current M7 + opaque-wall shading,peak_cooling_kw_pct_change,Peak cooling,validation,96,301,2,0.08612773742857445,0.11774234584809552,0.9779557209149603,0.8
+M7+Wall,Current M7 + opaque-wall shading,peak_cooling_kw_pct_change,Peak cooling,test,96,301,2,0.07499313928968358,0.09531387867561082,0.9862110281063717,0.9
+M7+Wall,Current M7 + opaque-wall shading,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,301,2,0.17128248942174917,0.25374188433751277,0.942531796466132,0.9
+M7-noZone,Current M7 without zone shading,annual_cooling_kwh_pct_change,Cooling,validation,96,139,2,0.0541273908688516,0.07584645137209446,0.9874809123278045,0.9
+M7-noZone,Current M7 without zone shading,annual_cooling_kwh_pct_change,Cooling,test,96,139,2,0.053713452605227176,0.06795779290143597,0.9902248973295954,0.9
+M7-noZone,Current M7 without zone shading,annual_cooling_kwh_pct_change,Cooling,typical_external,41,139,2,0.1441028344125148,0.19843034544536428,0.9544694997549629,0.9
+M7-noZone,Current M7 without zone shading,annual_heating_kwh_pct_change,Heating,validation,96,139,2,0.16972993570771877,0.25538831192197436,0.9904214444474779,0.8
+M7-noZone,Current M7 without zone shading,annual_heating_kwh_pct_change,Heating,test,96,139,2,0.20402917326859296,0.3374027368930404,0.9846589036984664,1.0
+M7-noZone,Current M7 without zone shading,annual_heating_kwh_pct_change,Heating,typical_external,41,139,2,0.4478364949834426,0.9098144100538149,0.9581057246651808,0.9
+M7-noZone,Current M7 without zone shading,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,139,2,0.04787109635115209,0.06750228624901367,0.9881958545538442,0.9
+M7-noZone,Current M7 without zone shading,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,139,2,0.0462938818538492,0.06059737244142091,0.9907417258845903,0.9
+M7-noZone,Current M7 without zone shading,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,139,2,0.13453650556050642,0.18755356072729104,0.9505502226497076,0.9
+M7-noZone,Current M7 without zone shading,peak_cooling_kw_pct_change,Peak cooling,validation,96,139,2,0.08764356713341792,0.11848872796412306,0.9776753526971552,0.9
+M7-noZone,Current M7 without zone shading,peak_cooling_kw_pct_change,Peak cooling,test,96,139,2,0.07701663976035075,0.09717014461792717,0.9856687095251827,0.9
+M7-noZone,Current M7 without zone shading,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,139,2,0.1657001921122266,0.2513535722586187,0.9436085290031926,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_cooling_kwh_pct_change,Cooling,validation,96,229,2,0.05336919093168038,0.07399543269427404,0.9880845080795683,1.0
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_cooling_kwh_pct_change,Cooling,test,96,229,2,0.04988324123453947,0.06484138752843094,0.9911008731844665,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_cooling_kwh_pct_change,Cooling,typical_external,41,229,2,0.1472543557199761,0.19855487498483076,0.9544123343919708,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_heating_kwh_pct_change,Heating,validation,96,229,2,0.1757255914457878,0.26098692806881196,0.9899968795449502,0.8
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_heating_kwh_pct_change,Heating,test,96,229,2,0.20489062602626895,0.33904029951483283,0.9845096282649731,1.0
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_heating_kwh_pct_change,Heating,typical_external,41,229,2,0.4592996974531986,0.8813262272400049,0.9606882434862609,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,229,2,0.04727132236222803,0.06613372101694628,0.9886696453082785,0.8
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,229,2,0.044146178044435026,0.05876466807869176,0.9912932710688707,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,229,2,0.13577141418572694,0.18888409504252412,0.9498461250673922,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,peak_cooling_kw_pct_change,Peak cooling,validation,96,229,2,0.08681555760185732,0.11809495116629797,0.9778234903422047,0.8
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,peak_cooling_kw_pct_change,Peak cooling,test,96,229,2,0.07686393742581232,0.09578350587065336,0.986074812276206,0.9
+M7-noZone+Wall,Current M7 without zone shading + opaque-wall shading,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,229,2,0.1702725513132153,0.2510534121453905,0.9437431311382246,0.9

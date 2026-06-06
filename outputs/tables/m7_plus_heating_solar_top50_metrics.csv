@@ -1,0 +1,17 @@
+﻿feature_set,feature_label,target,target_label,split,n_samples,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,validation,96,184,2,0.0569030392983596,0.0795581097317632,0.9862256517085085,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,test,96,184,2,0.05441781484339898,0.06907691958003956,0.9899002942482148,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,validation,96,184,2,0.20943696351964594,0.33213458282557357,0.9837995833797537,0.8
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,test,96,184,2,0.2035556359184029,0.3477534073729238,0.9837032132766764,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,184,2,0.049674541140257655,0.06977454991739969,0.9873877760139096,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,184,2,0.04759750897667811,0.061711816301015916,0.9903980573825133,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,184,2,0.08409746351582177,0.11667834579497367,0.9783523349921462,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,test,96,184,2,0.07786940893321657,0.0962172618621075,0.985948406170333,0.9
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,annual_cooling_kwh_pct_change,Cooling,validation,96,211,2,0.05539169021270963,0.07811449572266035,0.986720998643805,0.9
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,annual_cooling_kwh_pct_change,Cooling,test,96,211,2,0.05279304191781079,0.06800350228733178,0.9902117431588144,0.9
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,annual_heating_kwh_pct_change,Heating,validation,96,211,2,0.20462568581036233,0.3154395313841659,0.9853873081820449,0.8
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,annual_heating_kwh_pct_change,Heating,test,96,211,2,0.20743313863735943,0.3629300513691021,0.9822497262890781,0.9
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,211,2,0.04821041006406913,0.07035845216020496,0.9871758041801368,0.8
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,211,2,0.04704620634112199,0.06161534259920617,0.9904280552317908,0.9
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,peak_cooling_kw_pct_change,Peak cooling,validation,96,211,2,0.08354060073974807,0.11690656217160705,0.9782675689087059,0.9
+M7_plus_heating_solar_top50,M7 + heating_solar_top50,peak_cooling_kw_pct_change,Peak cooling,test,96,211,2,0.0785561464883538,0.09973754527792868,0.984901390571252,0.9

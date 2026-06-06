@@ -1,0 +1,73 @@
+﻿feature_set,feature_label,target,target_label,split,n_samples,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M1_flat_geometry,M1 flat geometry,annual_cooling_kwh_pct_change,Cooling,validation,96,49,2,0.09467659483611252,0.12843604943191417,0.964101522865687,1.0
+M1_flat_geometry,M1 flat geometry,annual_cooling_kwh_pct_change,Cooling,test,96,49,2,0.09622938954129091,0.12633017070133704,0.9662202086830572,0.8
+M1_flat_geometry,M1 flat geometry,annual_cooling_kwh_pct_change,Cooling,typical_external,41,49,2,0.257399906867212,0.33276701628501104,0.8719537717281821,0.8
+M1_flat_geometry,M1 flat geometry,annual_heating_kwh_pct_change,Heating,validation,96,49,2,0.3536214404008265,0.5143454212816662,0.9611485042422846,1.0
+M1_flat_geometry,M1 flat geometry,annual_heating_kwh_pct_change,Heating,test,96,49,2,0.34107684470769867,0.5034279306729121,0.9658466107494734,0.8
+M1_flat_geometry,M1 flat geometry,annual_heating_kwh_pct_change,Heating,typical_external,41,49,2,1.0278889978718024,1.496996390683514,0.8865797586997908,0.9
+M1_flat_geometry,M1 flat geometry,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,49,2,0.08954935059509522,0.12234535439501645,0.9612231475527995,0.9
+M1_flat_geometry,M1 flat geometry,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,49,2,0.09112878202743796,0.11836711757747054,0.9646748029794038,0.8
+M1_flat_geometry,M1 flat geometry,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,49,2,0.23433443583783856,0.3022202208276741,0.8716012634547893,0.8
+M1_flat_geometry,M1 flat geometry,peak_cooling_kw_pct_change,Peak cooling,validation,96,49,2,0.13193506017610723,0.1816587989097422,0.9475260920740315,0.8
+M1_flat_geometry,M1 flat geometry,peak_cooling_kw_pct_change,Peak cooling,test,96,49,2,0.1354941857220794,0.17323247620590695,0.9544510649975833,0.8
+M1_flat_geometry,M1 flat geometry,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,49,2,0.28534561156110033,0.3854923839964926,0.8673598805117424,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_cooling_kwh_pct_change,Cooling,validation,96,73,2,0.07796359560454967,0.10363383238367148,0.976627494767604,1.0
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_cooling_kwh_pct_change,Cooling,test,96,73,2,0.07399774995662788,0.09128162632253704,0.9823636164744544,0.8
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_cooling_kwh_pct_change,Cooling,typical_external,41,73,2,0.16069582159813453,0.21913057070137118,0.9444745375036099,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_heating_kwh_pct_change,Heating,validation,96,73,2,0.2360267354156298,0.35756651882665025,0.9812236280411273,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_heating_kwh_pct_change,Heating,test,96,73,2,0.23727761468243,0.33952194937167585,0.9844655849170704,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_heating_kwh_pct_change,Heating,typical_external,41,73,2,0.6128460192571388,1.0285534231437239,0.9464569917034478,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,73,2,0.0737717416130458,0.09493062521946558,0.9766541188731757,0.8
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,73,2,0.07265947269699785,0.08924791424222127,0.9799174619128278,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,73,2,0.1467101335433526,0.19943457343103546,0.9440867662695992,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,73,2,0.11575048357962532,0.1553253340235876,0.9616367736193113,0.9
+M7_geometric_potential_hg,M7 geometric-potential HG,peak_cooling_kw_pct_change,Peak cooling,test,96,73,2,0.11964279179381453,0.15372932938222128,0.9641298604931944,0.8
+M7_geometric_potential_hg,M7 geometric-potential HG,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,73,2,0.2606295904358881,0.3542357527522618,0.8879974052586239,0.9
+M8_current_raytrace_hg,Current ray-traced HG,annual_cooling_kwh_pct_change,Cooling,validation,96,97,2,0.06202285481886496,0.08378745933200274,0.9847222221235038,0.9
+M8_current_raytrace_hg,Current ray-traced HG,annual_cooling_kwh_pct_change,Cooling,test,96,97,2,0.06829325728851925,0.08477534732115943,0.9847881528890499,0.9
+M8_current_raytrace_hg,Current ray-traced HG,annual_cooling_kwh_pct_change,Cooling,typical_external,41,97,2,0.1781701592257844,0.24065514505598484,0.9330305785352688,0.9
+M8_current_raytrace_hg,Current ray-traced HG,annual_heating_kwh_pct_change,Heating,validation,96,97,2,0.2375270170257119,0.3987083086564268,0.9766542108230221,0.8
+M8_current_raytrace_hg,Current ray-traced HG,annual_heating_kwh_pct_change,Heating,test,96,97,2,0.2058495810426595,0.2782078104124643,0.9895696752522127,0.9
+M8_current_raytrace_hg,Current ray-traced HG,annual_heating_kwh_pct_change,Heating,typical_external,41,97,2,0.48154925985858843,0.8947789049174316,0.9594789646108648,1.0
+M8_current_raytrace_hg,Current ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,97,2,0.05512700353466302,0.07609089896825956,0.9850009753933144,0.8
+M8_current_raytrace_hg,Current ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,97,2,0.06362313434458654,0.07954806659990084,0.9840455548204041,0.9
+M8_current_raytrace_hg,Current ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,97,2,0.14771512254023886,0.20335753781258736,0.9418654569724495,0.8
+M8_current_raytrace_hg,Current ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,97,2,0.0855528441286962,0.1213202824939298,0.9765956083008912,0.7
+M8_current_raytrace_hg,Current ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,test,96,97,2,0.09153080461577083,0.11369943430824593,0.9803783191158219,0.9
+M8_current_raytrace_hg,Current ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,97,2,0.23513314983199285,0.3529691232956755,0.8887969414552722,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_cooling_kwh_pct_change,Cooling,validation,96,139,0,0.07209519009953964,0.09123478314877273,0.9818856382464214,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_cooling_kwh_pct_change,Cooling,test,96,139,0,0.09356309719615459,0.11645159986691778,0.9712965754113837,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_cooling_kwh_pct_change,Cooling,typical_external,41,139,0,0.17149025731748316,0.24021073849052677,0.9332776887381696,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_heating_kwh_pct_change,Heating,validation,96,139,0,0.25883488654270187,0.43027677942232434,0.972810964235875,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_heating_kwh_pct_change,Heating,test,96,139,0,0.2749001187392655,0.3606721100040092,0.9824699031670003,0.8
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_heating_kwh_pct_change,Heating,typical_external,41,139,0,0.5610201606546996,0.9750058145562726,0.95188688540921,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,139,0,0.06901244921864279,0.08691199269019068,0.9804315240752528,0.8
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,139,0,0.09098012025922948,0.11256895837541421,0.9680508179713506,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,139,0,0.17210997172091697,0.2359458346825023,0.9217402704390436,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,139,0,0.1030723945406705,0.1449019911869072,0.9666128584064689,0.8
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,peak_cooling_kw_pct_change,Peak cooling,test,96,139,0,0.11993979223878125,0.15338365199664253,0.9642909950701326,0.9
+attribute_raytrace_hg_compact,Compact attribute-enhanced HG,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,139,0,0.25941632496785155,0.3586632956798717,0.8851800986404889,1.0
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_cooling_kwh_pct_change,Cooling,validation,96,313,0,0.07199107431726837,0.09108102870495909,0.9819466416632384,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_cooling_kwh_pct_change,Cooling,test,96,313,0,0.09112808116909572,0.11318403556169698,0.9728847791842661,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_cooling_kwh_pct_change,Cooling,typical_external,41,313,0,0.17148375299504445,0.24701817399217202,0.9294423579038682,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_heating_kwh_pct_change,Heating,validation,96,313,0,0.2687962489769325,0.4361841345039956,0.9720592720420729,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_heating_kwh_pct_change,Heating,test,96,313,0,0.286261729396391,0.36382794411864866,0.9821617889182187,0.8
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_heating_kwh_pct_change,Heating,typical_external,41,313,0,0.5457054382937184,0.9323299337700476,0.9560065200593362,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,313,0,0.06858045122541202,0.08718187109074645,0.9803098076527402,0.8
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,313,0,0.09050597201282096,0.11134773604786723,0.9687402693729856,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,313,0,0.16934706304564612,0.2395357323698398,0.9193407222850609,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,peak_cooling_kw_pct_change,Peak cooling,validation,96,313,0,0.10622505970638622,0.14605628130782256,0.9660788154144914,0.8
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,peak_cooling_kw_pct_change,Peak cooling,test,96,313,0,0.11804960837063432,0.15386914399747892,0.9640645840701859,0.9
+attribute_raytrace_hg_readout,Attribute-enhanced HG readout,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,313,0,0.2616095578329267,0.36618617786337354,0.8803129412765448,1.0
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_cooling_kwh_pct_change,Cooling,validation,96,362,2,0.06739027762725086,0.08705705774316304,0.983506602765069,0.9
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_cooling_kwh_pct_change,Cooling,test,96,362,2,0.08696200825265273,0.10910069932400364,0.9748059570673829,0.8
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_cooling_kwh_pct_change,Cooling,typical_external,41,362,2,0.15671332337151844,0.2164582613312348,0.945820551934224,0.9
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_heating_kwh_pct_change,Heating,validation,96,362,2,0.23078546551686366,0.3896021812521924,0.9777084253956827,1.0
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_heating_kwh_pct_change,Heating,test,96,362,2,0.2776597804583132,0.3695626921619077,0.9815950162530388,0.8
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_heating_kwh_pct_change,Heating,typical_external,41,362,2,0.5288810306910472,0.9283451141946276,0.9563817765875957,0.9
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,362,2,0.06390300764172548,0.08261585441666965,0.9823182850515925,0.8
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,362,2,0.08337417310045225,0.10296997601524352,0.9732672478491645,0.7
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,362,2,0.14933110073262196,0.2137134817561428,0.9357937134560393,0.8
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,peak_cooling_kw_pct_change,Peak cooling,validation,96,362,2,0.09863125251914569,0.1386075041909514,0.969450506144874,0.8
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,peak_cooling_kw_pct_change,Peak cooling,test,96,362,2,0.09967214218167982,0.12285467414635262,0.9770911668508477,0.9
+attribute_raytrace_hg_plus_geometry,Attribute-enhanced HG + flat geometry,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,362,2,0.22731719472984477,0.3336466541215378,0.9006387954362716,1.0

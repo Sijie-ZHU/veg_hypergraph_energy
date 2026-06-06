@@ -1,0 +1,5 @@
+﻿feature_set,feature_label,n_numeric_features,n_categorical_features
+M6_representative_raytrace,M6 representative ray-traced HG,97,2
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,184,2
+M7_heating_plus,M7-heating+,265,2
+M7_multiscale_heating_plus,M7 multi-scale heating+,289,2

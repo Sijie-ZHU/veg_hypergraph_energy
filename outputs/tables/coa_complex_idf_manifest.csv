@@ -1,0 +1,10 @@
+﻿layout_id,layout_name,N_tree,idf_path,shading_surface_count
+CA000,no_tree,0,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA000_no_tree.idf,0
+CA001,south_near_6,6,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA001_south_near_6.idf,12
+CA002,north_near_6,6,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA002_north_near_6.idf,12
+CA003,east_west_near_8,6,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA003_east_west_near_8.idf,12
+CA004,south_north_near_8,8,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA004_south_north_near_8.idf,16
+CA005,all_facades_near_12,12,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA005_all_facades_near_12.idf,24
+CA006,south_far_8,8,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA006_south_far_8.idf,16
+CA007,long_south_near_12,10,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA007_long_south_near_12.idf,20
+CA008,all_facades_far_12,12,E:\能耗优化\veg_hypergraph_energy\data\complex_geometry\coa\simulation_idfs\CA008_all_facades_far_12.idf,24

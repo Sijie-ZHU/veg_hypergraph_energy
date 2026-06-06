@@ -1,0 +1,25 @@
+﻿feature_block,feature_block_label,target,target_label,n_numeric_features,n_categorical_features,RMSE,A0_RMSE,normalized_rmse
+A0,Layout geometry only,annual_cooling_kwh_pct_change,Cooling,49,2,0.12633017070133704,0.12633017070133704,1.0
+A0,Layout geometry only,annual_heating_kwh_pct_change,Heating,49,2,0.5034279306729121,0.5034279306729121,1.0
+A0,Layout geometry only,annual_total_hvac_kwh_pct_change,Total HVAC,49,2,0.11836711757747054,0.11836711757747054,1.0
+A0,Layout geometry only,peak_cooling_kw_pct_change,Peak cooling,49,2,0.17323247620590695,0.17323247620590695,1.0
+A1,A0 + annual cumulative shading,annual_cooling_kwh_pct_change,Cooling,52,2,0.06796187988869676,0.12633017070133704,0.537970300454739
+A1,A0 + annual cumulative shading,annual_heating_kwh_pct_change,Heating,52,2,0.4339983104407082,0.5034279306729121,0.86208627689886
+A1,A0 + annual cumulative shading,annual_total_hvac_kwh_pct_change,Total HVAC,52,2,0.05727877479725634,0.11836711757747054,0.48390782820041
+A1,A0 + annual cumulative shading,peak_cooling_kw_pct_change,Peak cooling,52,2,0.14037618423100434,0.17323247620590695,0.8103341088546868
+A2,A1 + cooling/peak shading pathway,annual_cooling_kwh_pct_change,Cooling,58,2,0.06670939612418991,0.12633017070133704,0.5280559327502269
+A2,A1 + cooling/peak shading pathway,annual_heating_kwh_pct_change,Heating,58,2,0.4590180156191825,0.5034279306729121,0.9117849599755645
+A2,A1 + cooling/peak shading pathway,annual_total_hvac_kwh_pct_change,Total HVAC,58,2,0.05767658213651838,0.11836711757747054,0.4872686208546847
+A2,A1 + cooling/peak shading pathway,peak_cooling_kw_pct_change,Peak cooling,58,2,0.09796306841927199,0.17323247620590695,0.5655005952973361
+A3,A2 + heating penalty pathway,annual_cooling_kwh_pct_change,Cooling,64,2,0.0639123096763295,0.12633017070133704,0.5059148524973305
+A3,A2 + heating penalty pathway,annual_heating_kwh_pct_change,Heating,64,2,0.38277496242779546,0.5034279306729121,0.7603371587193332
+A3,A2 + heating penalty pathway,annual_total_hvac_kwh_pct_change,Total HVAC,64,2,0.05722676943975448,0.11836711757747054,0.4834684717425844
+A3,A2 + heating penalty pathway,peak_cooling_kw_pct_change,Peak cooling,64,2,0.10076419566785866,0.17323247620590695,0.5816703534739565
+A4,A3 + facade/zone spatial delivery,annual_cooling_kwh_pct_change,Cooling,184,2,0.06548126642415666,0.12633017070133704,0.5183343461077397
+A4,A3 + facade/zone spatial delivery,annual_heating_kwh_pct_change,Heating,184,2,0.3420107944338954,0.5034279306729121,0.6793639637291145
+A4,A3 + facade/zone spatial delivery,annual_total_hvac_kwh_pct_change,Total HVAC,184,2,0.059512388644868935,0.11836711757747054,0.5027780507193516
+A4,A3 + facade/zone spatial delivery,peak_cooling_kw_pct_change,Peak cooling,184,2,0.09839604462691712,0.17323247620590695,0.5679999892743088
+A5,Full M7,annual_cooling_kwh_pct_change,Cooling,211,2,0.06623552262188867,0.12633017070133704,0.5243048612550292
+A5,Full M7,annual_heating_kwh_pct_change,Heating,211,2,0.33839647627968567,0.5034279306729121,0.6721845484960768
+A5,Full M7,annual_total_hvac_kwh_pct_change,Total HVAC,211,2,0.06285233650561063,0.11836711757747054,0.5309949062878394
+A5,Full M7,peak_cooling_kw_pct_change,Peak cooling,211,2,0.09820921287241202,0.17323247620590695,0.566921486221088

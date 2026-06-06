@@ -1,0 +1,9 @@
+﻿model_id,model,model_group,feature_key,n_numeric_features,n_categorical_features,purpose
+M0,Conventional layout descriptors,Traditional baseline,conventional_counts,8,2,"Tests simple tree counts, facade counts, near/far counts, and categorical layout labels."
+M1,Geometry-enhanced layout descriptors,Traditional baseline,layout_geometry,49,2,"Strong conventional baseline using tree centroid, spread, corner counts, facade entropy, and simple potential indices."
+M2,Fixed candidate-position encoding,Site-specific baseline,position_vector,68,0,Strong but non-transferable 0/1 encoding for every candidate planting point.
+M3,Static hypergraph descriptors,Hypergraph ablation,static_hypergraph_summary,18,0,Tests tree-window-facade-zone hypergraph weights without time-group dynamics.
+M4,Dynamic hypergraph descriptors,Hypergraph ablation,dynamic_hypergraph_summary,24,0,Tests dynamic hypergraph weights without explicit layout-geometry descriptors.
+M5,Geometric-potential dynamic hypergraph,Low-cost hypergraph,geometry_plus_dynamic_hypergraph,73,2,Uses geometric-potential dynamic HG weights plus layout attributes; no ray tracing.
+M6,Representative ray-traced dynamic hypergraph,Ray-traced hypergraph,raytrace_dynamic_hypergraph,97,2,Uses representative-time overlap ray tracing with layout attributes.
+M7,Annual-smoothed ray-traced dynamic hypergraph,Ray-traced hypergraph,annual_smoothed_raytrace_hg,211,2,"Uses layout attributes, annual-smoothed occupied/peak ray tracing, and one heating-sensitive south-window winter solar group."

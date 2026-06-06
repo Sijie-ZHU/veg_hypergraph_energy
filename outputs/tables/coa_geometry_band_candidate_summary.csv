@@ -1,0 +1,4 @@
+﻿context,total,near_4m,far_10m,segment_count
+outer_corner,16,8,8,4
+outer_envelope,38,19,19,7
+recess,4,2,2,2

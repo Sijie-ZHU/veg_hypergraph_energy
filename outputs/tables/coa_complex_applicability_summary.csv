@@ -1,0 +1,15 @@
+﻿metric,value
+zones,36
+building_surfaces,659
+fenestration_surfaces,45
+exterior_wall_surfaces,83
+candidate_positions,52
+verified_layouts_including_baseline,9
+span_x_m,80.1
+span_y_m,21.6
+height_m,13.5
+best_layout_id,CA005
+best_layout_name,all_facades_near_12
+best_total_hvac_change_pct,-2.089
+best_peak_cooling_change_pct,-3.467
+best_heating_change_pct,6.579

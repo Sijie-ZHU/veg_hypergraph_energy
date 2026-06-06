@@ -1,0 +1,8 @@
+﻿feature_set,feature_label,n_true_pareto,n_pred_pareto,intersection_count,pareto_precision,pareto_recall,pareto_f1,split
+M1_flat_geometry,M1 flat geometry,18,17,10,0.5882352941176471,0.5555555555555556,0.5714285714285715,test
+M7_geometric_potential_hg,M7 geometric-potential HG,18,15,13,0.8666666666666667,0.7222222222222222,0.7878787878787877,test
+M8_current_raytrace_hg,Current M8 reference,18,17,14,0.8235294117647058,0.7777777777777778,0.7999999999999999,test
+clean_representative_raytrace_hg,Clean representative ray-traced HG,18,21,15,0.7142857142857143,0.8333333333333334,0.7692307692307692,test
+annual_smoothed_raytrace_only,Annual-smoothed raytrace only,18,22,16,0.7272727272727273,0.8888888888888888,0.7999999999999999,test
+annual_smoothed_raytrace_hg,Clean annual-smoothed ray-traced HG,18,18,15,0.8333333333333334,0.8333333333333334,0.8333333333333334,test
+clean_current_plus_annual_smoothed_raytrace_hg,Clean representative + annual-smoothed HG,18,19,15,0.7894736842105263,0.8333333333333334,0.8108108108108109,test

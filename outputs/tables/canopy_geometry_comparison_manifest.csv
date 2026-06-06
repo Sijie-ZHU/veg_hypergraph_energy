@@ -1,0 +1,5 @@
+﻿mode,layout_id,layout_name,N_tree,idf_path,run_dir,status,return_code,runtime_sec
+face48,L0001,south_near_row_4,4,E:\能耗优化\veg_hypergraph_energy\data\comparison_idfs\tree_geometry\face48_L0001_south_near_row_4.idf,E:\eplus_runs\canopy_geometry_compare\face48_L0001_south_near_row_4,success,0,539.21
+face48,L0010,east_west_8,8,E:\能耗优化\veg_hypergraph_energy\data\comparison_idfs\tree_geometry\face48_L0010_east_west_8.idf,E:\eplus_runs\canopy_geometry_compare\face48_L0010_east_west_8,success,0,1561.04
+face48,L0016,near_only_12,12,E:\能耗优化\veg_hypergraph_energy\data\comparison_idfs\tree_geometry\face48_L0016_near_only_12.idf,E:\eplus_runs\canopy_geometry_compare\face48_L0016_near_only_12,success,0,2925.58
+face48,L0032,corner_augmented_near_8,8,E:\能耗优化\veg_hypergraph_energy\data\comparison_idfs\tree_geometry\face48_L0032_corner_augmented_near_8.idf,E:\eplus_runs\canopy_geometry_compare\face48_L0032_corner_augmented_near_8,success,0,1423.11

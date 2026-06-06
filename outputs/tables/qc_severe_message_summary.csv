@@ -1,0 +1,4 @@
+﻿category,message,count
+warmup_convergence,"CheckWarmupConvergence: Loads Initialization, Zone=""PERIMETER_TOP_ZN_2"" did not converge after 25 warmup days.",60
+warmup_convergence,"CheckWarmupConvergence: Loads Initialization, Zone=""PERIMETER_TOP_ZN_3"" did not converge after 25 warmup days.",60
+warmup_convergence,"CheckWarmupConvergence: Loads Initialization, Zone=""PERIMETER_TOP_ZN_4"" did not converge after 25 warmup days.",33

@@ -1,0 +1,13 @@
+﻿model_id,model,target,target_label,split,n_samples,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_cooling_kwh_pct_change,Cooling,validation,96,211,2,0.054097641110684276,0.07636946905113248,0.9873076601926393,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_cooling_kwh_pct_change,Cooling,test,96,211,2,0.05199013346067224,0.06623552262188867,0.9907140844190973,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_cooling_kwh_pct_change,Cooling,typical_external,41,211,2,0.14839467634410913,0.19935782162611768,0.9540428800901688,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_heating_kwh_pct_change,Heating,validation,96,211,2,0.17779774498524495,0.2659487660874619,0.9896129087542863,0.8
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_heating_kwh_pct_change,Heating,test,96,211,2,0.2040601144092223,0.33839647627968567,0.984568403531789,1.0
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_heating_kwh_pct_change,Heating,typical_external,41,211,2,0.45103432304496366,0.9105951903507308,0.9580337885429836,1.0
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,211,2,0.0501577176173541,0.06865808605225679,0.9877881637325396,0.8
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,211,2,0.04746765635982908,0.06285233650561063,0.9900398632144006,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,annual_total_hvac_kwh_pct_change,Total HVAC,typical_external,41,211,2,0.13572202185850157,0.18712639146344182,0.9507752183224483,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,peak_cooling_kw_pct_change,Peak cooling,validation,96,211,2,0.08623132187920009,0.11894599965366624,0.9775027096525226,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,peak_cooling_kw_pct_change,Peak cooling,test,96,211,2,0.07819978933906833,0.09820921287241202,0.9853605735865857,0.9
+M7,Annual-smoothed ray-traced dynamic hypergraph,peak_cooling_kw_pct_change,Peak cooling,typical_external,41,211,2,0.1688668061693211,0.25631019803819416,0.9413625504648488,0.9

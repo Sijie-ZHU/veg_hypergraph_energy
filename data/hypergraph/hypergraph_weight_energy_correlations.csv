@@ -1,0 +1,8 @@
+﻿weight_feature,target_metric,pearson_r,interpretation
+total_weight,annual_total_hvac_kwh_pct_change,-0.9419842269227848,higher potential weight should reduce total HVAC
+weight_time_cooling_daytime,annual_cooling_kwh_pct_change,-0.964552896629591,cooling-time weight vs annual cooling
+weight_time_peak_cooling_hours,peak_cooling_kw_pct_change,-0.827797568137041,peak-time weight vs peak cooling
+weight_time_heating_daytime,annual_heating_kwh_pct_change,0.9583286296428616,heating-time weight vs heating penalty
+weight_time_winter_sunny_hours,annual_heating_kwh_pct_change,0.9689087175493892,winter-sunny weight vs heating penalty
+weight_facade_south,annual_heating_kwh_pct_change,0.921024674148518,south weight vs heating penalty
+weight_facade_west,peak_cooling_kw_pct_change,-0.671635889030823,west weight vs peak cooling

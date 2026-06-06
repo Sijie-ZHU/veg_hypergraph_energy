@@ -1,0 +1,17 @@
+﻿target,target_label,feature_group,n_features,baseline_rmse,delta_rmse_mean,delta_rmse_std,normalized_importance
+annual_cooling_kwh_pct_change,Cooling,Layout descriptors,51,0.06623552262188867,0.10515369489121551,0.0075046938874579975,0.1336458623155051
+annual_cooling_kwh_pct_change,Cooling,Whole building window solar blocking indices,18,0.06623552262188867,0.7868084583342613,0.05521569124670323,1.0
+annual_cooling_kwh_pct_change,Cooling,Facade window solar blocking indices,72,0.06623552262188867,0.003699210833971032,0.0015723477524937444,0.004701539230783777
+annual_cooling_kwh_pct_change,Cooling,Zone linked window solar blocking indices,72,0.06623552262188867,1.3282353749637677e-05,2.459754360740899e-05,1.6881305238834774e-05
+annual_heating_kwh_pct_change,Heating,Layout descriptors,51,0.33839647627968567,0.1200056981641346,0.02240511651288553,0.04201985915424383
+annual_heating_kwh_pct_change,Heating,Whole building window solar blocking indices,18,0.33839647627968567,2.855928139207352,0.1674991348543123,1.0
+annual_heating_kwh_pct_change,Heating,Facade window solar blocking indices,72,0.33839647627968567,0.35005870806138734,0.03834617448120502,0.12257265974435348
+annual_heating_kwh_pct_change,Heating,Zone linked window solar blocking indices,72,0.33839647627968567,0.002191226213712106,0.0008495182350054265,0.0007672553744017766
+annual_total_hvac_kwh_pct_change,Total HVAC,Layout descriptors,51,0.06285233650561063,0.09775163568503242,0.008426230390934705,0.13464669750826527
+annual_total_hvac_kwh_pct_change,Total HVAC,Whole building window solar blocking indices,18,0.06285233650561063,0.7259861362662233,0.04065151474559755,1.0
+annual_total_hvac_kwh_pct_change,Total HVAC,Facade window solar blocking indices,72,0.06285233650561063,0.005020255242536166,0.0016450395558101744,0.006915084175512697
+annual_total_hvac_kwh_pct_change,Total HVAC,Zone linked window solar blocking indices,72,0.06285233650561063,3.531001691779954e-05,2.3931043555596675e-05,4.86373157198296e-05
+peak_cooling_kw_pct_change,Peak cooling,Layout descriptors,51,0.09820921287241202,0.1672232247313067,0.013229048808414707,0.21425440812397054
+peak_cooling_kw_pct_change,Peak cooling,Whole building window solar blocking indices,18,0.09820921287241202,0.7804890746264089,0.062197547698630264,1.0
+peak_cooling_kw_pct_change,Peak cooling,Facade window solar blocking indices,72,0.09820921287241202,0.10696489682183939,0.006367637628516205,0.1370485510934788
+peak_cooling_kw_pct_change,Peak cooling,Zone linked window solar blocking indices,72,0.09820921287241202,4.051574038384532e-05,4.9866885556538066e-05,5.1910707915083496e-05

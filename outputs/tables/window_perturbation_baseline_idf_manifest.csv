@@ -1,0 +1,2 @@
+﻿layout_id,layout_name,sample_type,window_perturbation_role,N_tree,selected_positions,idf_path,tree_count,shading_surface_count
+L0000,no_tree,baseline,perturbed_no_tree_baseline,0,,E:\能耗优化\veg_hypergraph_energy\data\window_position_perturbation\simulation_idfs\L0000_no_tree.idf,0,0

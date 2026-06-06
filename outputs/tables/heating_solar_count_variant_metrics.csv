@@ -1,0 +1,33 @@
+﻿feature_set,feature_label,target,target_label,split,n_samples,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,validation,96,184,2,0.0569030392983596,0.0795581097317632,0.9862256517085085,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,test,96,184,2,0.05441781484339898,0.06907691958003956,0.9899002942482148,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,validation,96,184,2,0.20943696351964594,0.33213458282557357,0.9837995833797537,0.8
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,test,96,184,2,0.2035556359184029,0.3477534073729238,0.9837032132766764,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,184,2,0.049674541140257655,0.06977454991739969,0.9873877760139096,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,184,2,0.04759750897667811,0.061711816301015916,0.9903980573825133,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,184,2,0.08409746351582177,0.11667834579497367,0.9783523349921462,0.9
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,test,96,184,2,0.07786940893321657,0.0962172618621075,0.985948406170333,0.9
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",annual_cooling_kwh_pct_change,Cooling,validation,96,292,2,0.055589359299958056,0.0805019676777321,0.9858968819919457,0.9
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",annual_cooling_kwh_pct_change,Cooling,test,96,292,2,0.053030436033260096,0.06766026610153068,0.9903103029421377,0.9
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",annual_heating_kwh_pct_change,Heating,validation,96,292,2,0.17383392854624355,0.2679587581272105,0.9894553079730022,0.8
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",annual_heating_kwh_pct_change,Heating,test,96,292,2,0.20890414248782407,0.3615335966748403,0.9823860598074234,1.0
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,292,2,0.047757539438577086,0.06918735935070063,0.9875991601687701,0.8
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",annual_total_hvac_kwh_pct_change,Total HVAC,test,96,292,2,0.04733870438410583,0.06169780350320827,0.9904024174811944,0.9
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",peak_cooling_kw_pct_change,Peak cooling,validation,96,292,2,0.0843789710753043,0.11644174176194669,0.9784400416117621,0.9
+M7_heating_solar_count,"M7 + heating-solar selected HG, count-weighted",peak_cooling_kw_pct_change,Peak cooling,test,96,292,2,0.07895251704652258,0.09716289542033432,0.985670847763868,0.9
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",annual_cooling_kwh_pct_change,Cooling,validation,96,292,2,0.055927638140461415,0.07855484355905872,0.9865708636165896,0.9
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",annual_cooling_kwh_pct_change,Cooling,test,96,292,2,0.05211714783322313,0.06676223280633647,0.9905658125289823,0.9
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",annual_heating_kwh_pct_change,Heating,validation,96,292,2,0.19378391751516147,0.3151233734905681,0.9854165854424136,0.8
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",annual_heating_kwh_pct_change,Heating,test,96,292,2,0.20087631661822722,0.33654029249005857,0.9847372310582407,1.0
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,292,2,0.04752577633348635,0.06729499772178456,0.9882682404566095,0.8
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",annual_total_hvac_kwh_pct_change,Total HVAC,test,96,292,2,0.046440892811097666,0.06086862410518821,0.9906586548580893,0.9
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",peak_cooling_kw_pct_change,Peak cooling,validation,96,292,2,0.08388460945587901,0.1168196110008289,0.9782998845898659,0.9
+M7_heating_solar_score,"M7 + heating-solar selected HG, score-weighted",peak_cooling_kw_pct_change,Peak cooling,test,96,292,2,0.07735186965389303,0.09771503387497363,0.9855075311931465,0.9
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,annual_cooling_kwh_pct_change,Cooling,validation,96,316,2,0.051918850863187656,0.07255978954102077,0.9885423862626029,1.0
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,annual_cooling_kwh_pct_change,Cooling,test,96,316,2,0.05388785335748139,0.06744495056597043,0.9903718759374482,0.9
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,annual_heating_kwh_pct_change,Heating,validation,96,316,2,0.19243134494689187,0.2878975335704245,0.9878276655704745,0.9
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,annual_heating_kwh_pct_change,Heating,test,96,316,2,0.1908101277722907,0.28735045541772447,0.9888728748299455,0.9
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,annual_total_hvac_kwh_pct_change,Total HVAC,validation,96,316,2,0.045205394530937304,0.06360927761666771,0.9895181361452153,0.8
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,96,316,2,0.046844337882258856,0.059715353301084906,0.9910092802396315,0.9
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,peak_cooling_kw_pct_change,Peak cooling,validation,96,316,2,0.08566185006076338,0.11731044896306154,0.9781171478582763,0.8
+M7_multiscale_solar_count,M7 + representative + heating-solar selected HG,peak_cooling_kw_pct_change,Peak cooling,test,96,316,2,0.08023508243547889,0.09903802427181305,0.9851124396046987,0.9

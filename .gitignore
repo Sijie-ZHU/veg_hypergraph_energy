@@ -1,0 +1,58 @@
+# Python/cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local scratch folders
+tmp/
+outputs/tmp_doc_media/
+outputs/logs/
+outputs/energyplus_test/
+
+# EnergyPlus/generated run artifacts
+*.audit
+*.bnd
+*.dbg
+*.dxf
+*.edd
+*.eio
+*.end
+*.err
+*.eso
+*.mdd
+*.mtd
+*.mtr
+*.rdd
+*.shd
+*.sql
+*.zsz
+*.log
+*.pid
+eplusout.*
+
+# Large manuscript image exports.
+# Keep PNG/SVG/PDF versions for the repository; TIFFs are too large for normal GitHub use.
+*.tif
+*.tiff
+
+# Generated IDF batches and diagnostic variants
+data/simulation_idfs/
+data/**/simulation_idfs/
+data/simulation_idfs_optimization_representatives/
+data/**/optimization_representative_idfs/
+data/complex_geometry/**/simulation_idfs/
+data/comparison_idfs/
+data/diagnostic_idfs/
+
+# Large generated ray-tracing / candidate-pool tables
+data/hypergraph/layout_dynamic_hyperedges.csv
+data/**/candidate_pool_layout_*.csv
+data/**/candidate_pool_*features*.csv
+data/**/coa_full_optimization_candidate_features.csv
+outputs/tables/*candidate_pool_predictions.csv
+outputs/tables/coa_full_optimization_candidate_predictions.csv
+
+# Trained local model binaries
+outputs/models/*.joblib
+outputs/models/**/*.joblib

@@ -1,0 +1,10 @@
+﻿layout_id,layout_name,sample_type,N_tree,run_dir,status,return_code,runtime_sec
+CA000,no_tree,baseline,0,E:\eplus_runs\coa_complex_demo\CA000_no_tree,skipped_success_exists,0,0.0
+CA001,south_near_6,typical,6,E:\eplus_runs\coa_complex_demo\CA001_south_near_6,skipped_success_exists,0,0.0
+CA002,north_near_6,typical,6,E:\eplus_runs\coa_complex_demo\CA002_north_near_6,skipped_success_exists,0,0.0
+CA003,east_west_near_8,typical,6,E:\eplus_runs\coa_complex_demo\CA003_east_west_near_8,skipped_success_exists,0,0.0
+CA004,south_north_near_8,typical,8,E:\eplus_runs\coa_complex_demo\CA004_south_north_near_8,skipped_success_exists,0,0.0
+CA005,all_facades_near_12,typical,12,E:\eplus_runs\coa_complex_demo\CA005_all_facades_near_12,skipped_success_exists,0,0.0
+CA006,south_far_8,typical,8,E:\eplus_runs\coa_complex_demo\CA006_south_far_8,skipped_success_exists,0,0.0
+CA007,long_south_near_12,typical,10,E:\eplus_runs\coa_complex_demo\CA007_long_south_near_12,skipped_success_exists,0,0.0
+CA008,all_facades_far_12,typical,12,E:\eplus_runs\coa_complex_demo\CA008_all_facades_far_12,success,0,91.71

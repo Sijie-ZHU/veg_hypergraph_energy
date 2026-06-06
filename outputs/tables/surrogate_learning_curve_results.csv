@@ -1,0 +1,601 @@
+﻿feature_set,model_id,model_label,target,target_label,train_size,repeat,test_size,MAE,RMSE,R2
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,0,96,0.15413450829258424,0.20314132790894004,0.8959555250678327
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,1,96,0.1636115652148806,0.21257347593998724,0.8860693443030402
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,2,96,0.16566931275932492,0.2146842101163489,0.8837955777434209
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,3,96,0.15400040366667112,0.19722237124213898,0.9019303103492922
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,4,96,0.14329134409645328,0.18285286978544096,0.9157003036533415
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,5,96,0.1865797686234877,0.23505841670572725,0.8606926400754668
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,6,96,0.15840757990151344,0.20331552453668197,0.8957770092755473
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,7,96,0.19122403688011316,0.2403193193449017,0.8543871107276464
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,8,96,0.1557302090860518,0.19321277842626522,0.9058773512692351
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,48,9,96,0.12287241193172155,0.16437726117330315,0.9318750919984984
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,0,96,0.11920261022729943,0.16259532258159415,0.933344107982911
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,1,96,0.14072065116478819,0.17647072528653124,0.9214822601246248
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,2,96,0.14408393462036467,0.17710716804000773,0.9209148894320862
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,3,96,0.14413207128408365,0.18396868790740875,0.9146683250093715
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,4,96,0.13622446256468215,0.16968569572318914,0.9274039626226473
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,5,96,0.14109142060823376,0.17495778311920374,0.9228228062608362
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,6,96,0.1307347231914321,0.17007748854706262,0.9270683368953931
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,7,96,0.13157121523789878,0.1600832300857061,0.9353878598898966
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,8,96,0.13839274630060458,0.1729299497297988,0.9246014699264486
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,96,9,96,0.13562332226187512,0.16816807035250503,0.9286967163282631
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,0,96,0.1383283893482603,0.17804113716226946,0.920078584392958
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,1,96,0.12004536835529689,0.15779014255106327,0.9372256555940539
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,2,96,0.125100435394796,0.15642769803430737,0.9383050299948397
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,3,96,0.12618663921273002,0.1650535232588739,0.9313133955619861
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,4,96,0.12455473044926789,0.15794921530414635,0.9370990225730709
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,5,96,0.11899713158247886,0.15362946158990526,0.9404925328146957
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,6,96,0.12928997415505447,0.16649779197599388,0.9301060788610233
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,7,96,0.11656879762215855,0.14536557509733983,0.9467222850014123
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,8,96,0.13464308095172717,0.1631599710215863,0.9328803492901444
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,192,9,96,0.1320149906182367,0.1681941022360186,0.928674639575708
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,0,96,0.11017360338544947,0.1465909898389722,0.9458202491591025
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,1,96,0.11339925513220735,0.14381005781363798,0.9478564049369743
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,2,96,0.12082769538599925,0.14735585548261163,0.9452533883843313
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,3,96,0.12009404107070108,0.15482024597948177,0.9395664710694518
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,4,96,0.11969146201043408,0.15059529571128102,0.942819853996168
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,5,96,0.1228724540459154,0.1538096330047617,0.9403528742963628
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,6,96,0.12353765136198695,0.15777816027785516,0.9372351891526586
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,7,96,0.11864718831555783,0.14631988995202802,0.946020459861141
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,8,96,0.12210225169273244,0.15142587846579925,0.9421873798900096
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,288,9,96,0.11928665682619959,0.15059024367176677,0.9428236903910593
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,0,96,0.11472077231159894,0.14441738062154988,0.9474150607995009
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,1,96,0.1160045477794236,0.14401537982643325,0.9477074046394997
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,2,96,0.1143281542244698,0.14548412246296277,0.9466353523405726
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,3,96,0.11638189206418365,0.14574737306329946,0.946442053094835
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,4,96,0.11549558788774827,0.1457463587078324,0.946442798584871
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,5,96,0.1143259882083903,0.14478341201878436,0.9471481659042653
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,6,96,0.11370620541859866,0.1440563255667699,0.9476776652683907
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,7,96,0.1141847359122838,0.14443378359752648,0.9474031148900118
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,8,96,0.11577419124455807,0.14574793431016111,0.9464416406100421
+conventional_counts,M0,M0 Conventional,annual_total_hvac_kwh_pct_change,Total HVAC,384,9,96,0.11483645245836553,0.14402475103083742,0.9477005989699337
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,0,96,0.21002902971377732,0.27008030999550425,0.8892852592870393
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,1,96,0.23384323835935605,0.29984894988136324,0.8635339362522445
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,2,96,0.2623145706878051,0.3526380657957985,0.8112539020645366
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,3,96,0.2503523446973939,0.3318896610201387,0.8328112512430292
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,4,96,0.25697880089973224,0.32835285820546917,0.836355579500204
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,5,96,0.23667162872120975,0.28566183818235785,0.8761420027259715
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,6,96,0.27283649652391684,0.33800634497658,0.826591929418002
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,7,96,0.224675291540967,0.2911234545814235,0.8713606038816288
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,8,96,0.20561751624326283,0.2673295648810186,0.8915290151102477
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,48,9,96,0.21660078619784437,0.29755247223777126,0.8656162591484353
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,0,96,0.19660613250599454,0.25796525022288885,0.8989951995275798
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,1,96,0.18027619732129926,0.2354894683634327,0.9158289821599065
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,2,96,0.21404611796013273,0.27267844679445524,0.8871448912661051
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,3,96,0.22740184997264887,0.292094718691015,0.8705008225925345
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,4,96,0.23241638287717004,0.28715005048124476,0.8748481152389396
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,5,96,0.20255416347660538,0.25998052761036256,0.8974108947586016
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,6,96,0.1868707064853887,0.2482056095364476,0.9064932881385477
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,7,96,0.22595028971753975,0.2779676541103609,0.882724275596628
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,8,96,0.2030778990387354,0.27361160641029997,0.886371144531697
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,96,9,96,0.2012561624791981,0.2664697987120956,0.8922256063429317
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,0,96,0.20448153967266927,0.27026753423372313,0.8891317074219854
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,1,96,0.20223719154465403,0.26750936308429324,0.8913830570921654
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,2,96,0.19560850987462183,0.24968965776810426,0.9053717717755152
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,3,96,0.20197903149189597,0.24922585573850692,0.905722991787614
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,4,96,0.19880245771387292,0.2770482280029069,0.8834988120149501
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,5,96,0.17131910522857785,0.22361397011567602,0.9241042486016269
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,6,96,0.20174632899389966,0.2641394120959857,0.8941024252178149
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,7,96,0.17948381020182783,0.2346978267570111,0.916393943983155
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,8,96,0.19566130721299443,0.25287387210625356,0.9029428537187184
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,192,9,96,0.18778720522909906,0.2503467797192537,0.9048730397832854
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,0,96,0.1818338088509647,0.24018685932644604,0.9124375131934218
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,1,96,0.17762869883726395,0.23036753301259807,0.919450630846453
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,2,96,0.17358617695221276,0.2234146609189312,0.9242394814759107
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,3,96,0.1812108032762534,0.2401719933871707,0.9124483519073477
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,4,96,0.1860348467260298,0.24970060670017796,0.9053634726671865
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,5,96,0.19282479400527416,0.2518375540008478,0.9037367354771382
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,6,96,0.19651602911095703,0.25875665122391894,0.8983745119330567
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,7,96,0.17573231550072013,0.23681511011635833,0.9148786664026624
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,8,96,0.19878719821226407,0.26339329471481054,0.8946998402532974
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,288,9,96,0.19157354451968522,0.25269684608885584,0.9030786971402869
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,0,96,0.17733098685140466,0.23956440279153693,0.912890770440971
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,1,96,0.1786904701511991,0.24125509439947374,0.9116569099235557
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,2,96,0.179605791628726,0.2383959679108042,0.9137384193414626
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,3,96,0.1783961981809884,0.23929776764322105,0.9130845676545172
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,4,96,0.17809516599906394,0.23959416823163765,0.9128691227704278
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,5,96,0.178124615316718,0.24207288686851633,0.9110569743067756
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,6,96,0.17541834809581025,0.2369362362987609,0.9147915684217798
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,7,96,0.17617235209746065,0.23721072836805115,0.9145940250890909
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,8,96,0.17599684868903243,0.2389887318526022,0.9133089127100866
+conventional_counts,M0,M0 Conventional,peak_cooling_kw_pct_change,Peak cooling,384,9,96,0.178671319018021,0.2413932606661374,0.9115556931583174
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,0,96,0.40012147021215894,0.5140607017492718,0.33372846674673784
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,1,96,0.4311442774234519,0.5353181438782078,0.277485818826842
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,2,96,0.45455634783397914,0.5706554476419976,0.17894852849043863
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,3,96,0.47915550896939063,0.6234332548595094,0.020053473881582407
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,4,96,0.36120005321091203,0.45501134495978507,0.4780043316169158
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,5,96,0.42840896700156045,0.5893663846947063,0.12422373272317988
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,6,96,0.4702639969349531,0.613110220027304,0.05223741548493177
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,7,96,0.4158757956096493,0.5162885667381832,0.32794090304199186
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,8,96,0.39959326928830113,0.5136420499781756,0.3348132498225057
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,48,9,96,0.43244396868386764,0.5509507642166743,0.23467124964614328
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,0,96,0.21589719123371556,0.2740586579158393,0.8106307313183605
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,1,96,0.19357639483211386,0.26467576080182764,0.8233755636283173
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,2,96,0.2557922173858694,0.32622917698818743,0.7316707296591192
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,3,96,0.26750103161394084,0.3287006024486511,0.7275897474331832
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,4,96,0.26765971735377775,0.33494627506673147,0.7171392077189217
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,5,96,0.27896545886616403,0.3663814944605369,0.6615539043974096
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,6,96,0.21932313297472814,0.289441462434347,0.7887756723294832
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,7,96,0.21536899511329252,0.2886097266537494,0.7899878719187339
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,8,96,0.2607542875492499,0.33027289450689434,0.7249774440209222
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,96,9,96,0.2436117400851651,0.3159199536241131,0.748361804212436
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,0,96,0.19495306457995143,0.2614866199511839,0.8276062997965293
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,1,96,0.15971661294119213,0.21413476737108134,0.8843896221200209
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,2,96,0.19929719176213598,0.2649269684787663,0.8230401307949474
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,3,96,0.19680151883829336,0.2609718607108711,0.8282843758121877
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,4,96,0.19172873199793491,0.25499184117442025,0.836063741760649
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,5,96,0.18445850800932817,0.24949492172865284,0.8430555836180447
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,6,96,0.23327407423950466,0.2998759563353371,0.7732716953006442
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,7,96,0.1893735574973169,0.25059169896170325,0.8416726984741223
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,8,96,0.16685247917337867,0.23129958882436474,0.8651123556793217
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,192,9,96,0.18463078381955142,0.23842759246762943,0.8566705363424596
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,0,96,0.18455592502488974,0.25116195789523166,0.8409512835994877
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,1,96,0.19587749466964766,0.2599192658001876,0.8296667660995436
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,2,96,0.1857608358559719,0.25769107590895984,0.8325746535499642
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,3,96,0.2020019020046858,0.26553237408412483,0.8222304366680397
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,4,96,0.20905069674403545,0.27215452026288617,0.8132530348728069
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,5,96,0.19093582094926057,0.2600304723386917,0.8295209806651129
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,6,96,0.17862193802555618,0.2574608515315613,0.832873679641929
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,7,96,0.20670072046075175,0.2696415890978362,0.8166857591636411
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,8,96,0.18560032562269693,0.2656662529589034,0.8220511320619397
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,288,9,96,0.19289132375285203,0.2546174491428885,0.8365447875108137
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,0,96,0.17509465073666627,0.23573596338949943,0.8598883866066626
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,1,96,0.17090275785253095,0.23306047985708003,0.8630507300843098
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,2,96,0.1666724086629713,0.22773337000634047,0.8692397342532523
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,3,96,0.16832074794170696,0.23452338831299105,0.8613260874482592
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,4,96,0.17481440519382266,0.23265338658113224,0.863528738504565
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,5,96,0.1710542690018996,0.23086835884572093,0.8656148500682451
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,6,96,0.16994247928798648,0.2366646369498424,0.8587822825864455
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,7,96,0.17480587725198016,0.23349842389481065,0.8625355636619326
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,8,96,0.16911603558813912,0.22936729683800283,0.867356662329211
+position_vector,M2,M2 Position encoding,annual_total_hvac_kwh_pct_change,Total HVAC,384,9,96,0.17567050198604495,0.242102029597712,0.8522187590033858
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,0,96,0.5196221013555952,0.6829557153062991,0.2920465736765314
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,1,96,0.4715651254724333,0.5944742062882106,0.46360387490847255
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,2,96,0.6062096205617004,0.745552294357728,0.15632375213498906
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,3,96,0.6419507407459671,0.8457463152437812,-0.08567497929025292
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,4,96,0.44457500412579254,0.5785184394574482,0.4920113458317966
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,5,96,0.5653236646812042,0.7464467104722222,0.15429827311498168
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,6,96,0.611762322612804,0.7966905790975017,0.03661703258481863
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,7,96,0.46384208835134605,0.6004556575419779,0.4527554026332906
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,8,96,0.42096626564027856,0.5457846550945626,0.5478711261752375
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,48,9,96,0.5373982721829507,0.6814976882210467,0.29506613532823556
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,0,96,0.2788332266124723,0.3491290941493807,0.8149914993050194
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,1,96,0.22951445585415578,0.31342785262880973,0.8508941183880827
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,2,96,0.26466488641158264,0.3313741382024148,0.8333302350257882
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,3,96,0.3090679686247142,0.39122821705793376,0.7676835614317448
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,4,96,0.3195337801730802,0.4081799022232873,0.7471151366321557
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,5,96,0.2809466839170817,0.37394891001848485,0.7877517374552058
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,6,96,0.25410554930034923,0.34108303352580843,0.8234206823884442
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,7,96,0.27428617040440323,0.3659267273186428,0.7967606189898816
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,8,96,0.2810173188348022,0.3597017710970658,0.8036166098960603
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,96,9,96,0.30345244107513974,0.3855764727848543,0.7743472384984864
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,0,96,0.22976911601402703,0.30964409664057657,0.8544724527712274
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,1,96,0.22252174917491288,0.2933229891875306,0.8694094338357661
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,2,96,0.24041398669631406,0.3244116400386047,0.8402604497062194
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,3,96,0.22585645214391117,0.30839495527045846,0.8556442355471452
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,4,96,0.21322884582454113,0.2920301651474143,0.870558055445525
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,5,96,0.22435013905037163,0.30814847309160615,0.8558748936936651
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,6,96,0.26261729197261,0.33682329646400444,0.8278036885595177
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,7,96,0.23662338074169967,0.31770880432252724,0.8467931791665319
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,8,96,0.22541980679314774,0.3175191628182817,0.8469760239617651
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,192,9,96,0.23079930453691896,0.30636083975217504,0.8575422427001869
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,0,96,0.2102195853692359,0.2901540080005239,0.8722159206146551
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,1,96,0.23372917961519057,0.30476057518148464,0.8590266015059185
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,2,96,0.21025477690079683,0.2910042410540099,0.871465936626342
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,3,96,0.22026990014025652,0.29735648324626046,0.8657932300181762
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,4,96,0.22961393900140056,0.30496224774757125,0.8588399640196881
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,5,96,0.23530810224401924,0.3235381039059824,0.8411195459035712
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,6,96,0.2131397849795252,0.3046216795264791,0.8591550704231998
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,7,96,0.2119540760860101,0.2807470944252467,0.8803672348590055
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,8,96,0.22331742366009946,0.3097945201429831,0.8543310253660341
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,288,9,96,0.21647838557354773,0.28613690420034943,0.8757296994721064
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,0,96,0.19470361679658452,0.2535134290829619,0.9024512879326398
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,1,96,0.19989517191807615,0.2590664106979466,0.8981310530714072
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,2,96,0.20343579555299773,0.2625407357526429,0.8953804141647663
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,3,96,0.20159627733178107,0.2628682472951401,0.8951192318872323
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,4,96,0.1951055939662616,0.25771736770400333,0.8991892201949099
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,5,96,0.19769744987425267,0.2592948134279588,0.8979513508698265
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,6,96,0.20035293669964083,0.2570201457270407,0.8997339441677601
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,7,96,0.19809160048159682,0.2576658450704339,0.8992295241738022
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,8,96,0.19824527266118327,0.2549841966146364,0.9013161397353299
+position_vector,M2,M2 Position encoding,peak_cooling_kw_pct_change,Peak cooling,384,9,96,0.20115097019154068,0.2603849403014468,0.8970914815694878
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,0,96,0.13201963145380946,0.17069377524655274,0.9265388341591899
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,1,96,0.14557967712800873,0.19698467939054928,0.9021665545357612
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,2,96,0.15128752987597846,0.2014622618995048,0.8976683775067601
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,3,96,0.1272117082268995,0.18226068127848388,0.916245446572141
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,4,96,0.15236912101796748,0.18773857736173497,0.9111352560521067
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,5,96,0.12655227035692068,0.16674475725123117,0.9298985785318475
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,6,96,0.15995417091514516,0.19989021136888663,0.899259174984908
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,7,96,0.14363960298929088,0.17602409911394093,0.9218791950954712
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,8,96,0.1418632935705423,0.18894543271526668,0.9099890706969345
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,9,96,0.12521120431212363,0.16222378579570665,0.9336483826797453
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,0,96,0.12089750924125027,0.14936582434372686,0.9437496888784438
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,1,96,0.12483739885578153,0.16157067891510848,0.9341815654761405
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,2,96,0.11258906953083342,0.1436852278019299,0.947946889019559
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,3,96,0.11496522789971159,0.143766267210589,0.9478881558709019
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,4,96,0.12295597946003804,0.1617316350608619,0.9340503639684716
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,5,96,0.117686839755202,0.15637500409187388,0.9383465878990224
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,6,96,0.13492215125972296,0.16774465524959764,0.9290553204281329
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,7,96,0.12040171171876797,0.16066929029883045,0.9349139074481391
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,8,96,0.1480857551811882,0.19243300893137508,0.9066355399242869
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,9,96,0.12268178580581002,0.16102113793559922,0.93462853290715
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,0,96,0.10042890981719305,0.12601802487637806,0.9599605792689706
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,1,96,0.0978527448785894,0.1259457732551688,0.9600064787940016
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,2,96,0.11453222112801113,0.14690871146674989,0.9455851360247376
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,3,96,0.10722434151542092,0.14003439838528164,0.9505584692293875
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,4,96,0.10020874570056891,0.12629492955584934,0.9597844253568255
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,5,96,0.11356856948084064,0.14137032449894144,0.9496106265286627
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,6,96,0.10508104986628088,0.13422881367579387,0.954573010925486
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,7,96,0.11332803995983114,0.1514021805818181,0.9422054736210642
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,8,96,0.10340053022099381,0.13267993016274582,0.9556153379720143
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,9,96,0.0954125129125727,0.11688755244242428,0.9655523992943877
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,0,96,0.09218148895756129,0.11558205609604714,0.96631758049897
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,1,96,0.09137389291782937,0.1164161698153162,0.9658296787476591
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,2,96,0.0910702510553189,0.11749063868835137,0.9651960145780624
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,3,96,0.09124514331060318,0.11149693911068449,0.9686564387973655
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,4,96,0.1021480867205699,0.12820126327002984,0.958561210725602
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,5,96,0.08714224133914461,0.11396122739544723,0.967255626543999
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,6,96,0.0909501789878196,0.11467712419350175,0.9668429384411289
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,7,96,0.09554078172753881,0.11962787311387127,0.9639182816991343
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,8,96,0.097877788316839,0.11660530426796135,0.9657185595643197
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,9,96,0.08720938475086866,0.1108595076428606,0.969013798578486
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,0,96,0.08903184896502377,0.11037386532134351,0.9692846864844294
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,1,96,0.08921357058408386,0.11073599424560074,0.9690828062631852
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,2,96,0.09014142396506687,0.11227398729058176,0.9682180352535471
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,3,96,0.08927043232054101,0.11158965456039653,0.968604289551772
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,4,96,0.0884484026717141,0.10907739816071382,0.9700020215400132
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,5,96,0.09141817448120766,0.11241269467179105,0.9681394575464402
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,6,96,0.09072968650162183,0.11281539302885846,0.9679107792985785
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,7,96,0.087421682942658,0.10906655877908265,0.9700079832403488
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,8,96,0.09031424490973639,0.1122716129441246,0.968219379475825
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,9,96,0.08917980235786184,0.11132279494828755,0.9687542717184993
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,0,96,0.20709252010447954,0.26578686089970466,0.8927773303269091
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,1,96,0.2795707343285752,0.380233025657709,0.7805582433081442
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,2,96,0.2556379361153684,0.3541059470571276,0.8096792932983727
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,3,96,0.2261951093540798,0.31379937359400395,0.8505404242774699
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,4,96,0.2483672734086789,0.3216513555666888,0.8429672007286864
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,5,96,0.20653371465691403,0.27021551387466647,0.8891743825687191
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,6,96,0.23643452667576803,0.32769942651373857,0.8370062456997766
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,7,96,0.19846331492808042,0.2612791224431637,0.896383476264442
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,8,96,0.19469349527312851,0.2593645430666719,0.89789645758342
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,9,96,0.20760480718543203,0.2678196115940925,0.891130970321504
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,0,96,0.18483655456876447,0.23395516007745917,0.9169222249074118
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,1,96,0.19253600899857837,0.2572475703097174,0.899556424584962
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,2,96,0.17337503751933778,0.22192095027485476,0.9252491376399195
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,3,96,0.20708000450832845,0.26109225936582464,0.8965316333660011
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,4,96,0.1910497706139662,0.2548945205621127,0.9013855402941733
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,5,96,0.18324824855041988,0.2413041205762205,0.9116210013428095
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,6,96,0.19474690378757317,0.24702564609811878,0.9073802321336581
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,7,96,0.20673738275599898,0.2707536820647488,0.8887324966519315
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,8,96,0.20521288573922716,0.2694187005923752,0.8898270255063097
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,9,96,0.2066684538908304,0.2752304024982116,0.8850226192529578
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,0,96,0.16656402162203468,0.21836171709446422,0.9276276621482245
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,1,96,0.17250570842460097,0.2232691163584605,0.9243381584354325
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,2,96,0.1881530509804885,0.23656094220035312,0.9150612856767183
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,3,96,0.18195616068246948,0.2430932579240564,0.9103055794483299
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,4,96,0.18355882289961878,0.23948071575064378,0.9129516195510929
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,5,96,0.17543382136311128,0.22887683701242484,0.9204897193205517
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,6,96,0.17153623311867494,0.23204538016175552,0.9182730195900045
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,7,96,0.18469313522643685,0.24780890577168826,0.9067919503718244
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,8,96,0.1842593415014929,0.24141187439569675,0.9115420528282105
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,9,96,0.17280177799917326,0.22270869988052622,0.9247175116368161
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,0,96,0.16682844279258083,0.23133144240610837,0.9187751473793984
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,1,96,0.163963289585172,0.2150920480064621,0.9297787897931354
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,2,96,0.1566843065900352,0.21253344681014263,0.9314394691561116
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,3,96,0.1547273746451839,0.21363154781390517,0.9307291726757418
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,4,96,0.16510227594725352,0.22181366684903717,0.9253213939108417
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,5,96,0.15388131828736287,0.20715684896338418,0.9348644337135451
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,6,96,0.15016021187420112,0.19859010917571823,0.9401402595287909
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,7,96,0.1634361276260261,0.21542837880181512,0.9295590139287091
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,8,96,0.15690036892867334,0.20951152940121015,0.9333752711198329
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,9,96,0.15005330287282131,0.20071703126803575,0.9388511843115179
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,0,96,0.15039151165803435,0.20363710011768407,0.9370590334035416
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,1,96,0.15295503178971068,0.20568999790552686,0.9357836010668861
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,2,96,0.1502846768739,0.20177101781062248,0.9382073002782516
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,3,96,0.15010349021116062,0.2055014946184703,0.9359012485522179
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,4,96,0.15282758484754103,0.20638860128871114,0.9353466524736227
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,5,96,0.1459778420105267,0.19894185714613163,0.9399280214735332
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,6,96,0.15018764915868651,0.20448188623248698,0.9365357304730431
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,7,96,0.15090241826324136,0.2046368195837067,0.9364395218825379
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,8,96,0.15316654326046195,0.20643890675306414,0.9353151312265828
+dynamic_hypergraph_summary,M4,M4 Dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,9,96,0.15405044838131624,0.2059590276223364,0.9356155091048053
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,0,96,0.11638114067475601,0.1444047011947732,0.9474242940041755
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,1,96,0.12409838196921724,0.1639159238657498,0.9322569508770843
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,2,96,0.14089902548475186,0.1960893552104159,0.9030538680965792
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,3,96,0.11976157165482093,0.1659488396932226,0.9305662071991763
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,4,96,0.14334201507540187,0.17677583594586113,0.9212105174961144
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,5,96,0.12248715960768465,0.15844351270470414,0.9367047130477842
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,6,96,0.1130970268601032,0.14688664589162395,0.9456014809383274
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,7,96,0.11625547471701454,0.15000238141377353,0.9432692197709559
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,8,96,0.13478904242603784,0.17497217110921842,0.9228101121087724
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,9,96,0.10745724186355027,0.14698730565125018,0.9455268980100898
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,0,96,0.11610988199769039,0.14530621591123358,0.9467657874069731
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,1,96,0.10473373412908965,0.1341444490710359,0.9546300959209791
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,2,96,0.10758147191454587,0.13344736660147333,0.9551004007480027
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,3,96,0.10975962832021251,0.1357107290313583,0.9535644262741424
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,4,96,0.09181628155592458,0.12127143670342082,0.962920019752955
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,5,96,0.09773983200648152,0.1273911118967632,0.9590832900747651
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,6,96,0.11989316133100188,0.14712285020274504,0.9454263867923035
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,7,96,0.10796675880745245,0.1381906418318217,0.9518518376105322
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,8,96,0.11467828726727765,0.13692317514992902,0.9527310046605157
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,9,96,0.10274900748369185,0.13467130505822145,0.9542730129942225
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,0,96,0.09271755367450747,0.11756751113578232,0.9651504561773299
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,1,96,0.09232815222356365,0.11637196239621654,0.9658556252274925
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,2,96,0.09318088423262845,0.11942290751442808,0.9640418177153179
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,3,96,0.10369831190110723,0.13225457549802164,0.9558994647550365
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,4,96,0.09353038995108427,0.11595701136981962,0.9660986903610411
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,5,96,0.10123444030591004,0.1275843741614356,0.9589590482156415
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,6,96,0.10063273113615732,0.1292630267071065,0.9578719758957684
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,7,96,0.10006531329593849,0.12264435918524146,0.9620756971972376
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,8,96,0.09812737622434671,0.11962218622451101,0.9639217121348232
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,9,96,0.08815224427221939,0.10618061226848483,0.9715741866982565
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,0,96,0.08718416231288806,0.10716813215545903,0.9710429863018865
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,1,96,0.0827918771847223,0.10457027614899188,0.9724298608184376
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,2,96,0.08525554157119582,0.10460969990217217,0.972409068614566
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,3,96,0.08428140511469877,0.10194977665085588,0.9737943457909426
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,4,96,0.0907003503976102,0.11155592610548462,0.9686232656616194
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,5,96,0.0781621827371054,0.09869947223527172,0.975438657028702
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,6,96,0.08839485642667368,0.110719214260006,0.9690921754075643
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,7,96,0.0833918413275535,0.10255030938662338,0.9734847089484551
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,8,96,0.0917467584067463,0.10895411605325958,0.9700697922085019
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,9,96,0.07987685588213476,0.09764451019649516,0.9759609051384335
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,0,96,0.07847171910280328,0.09747475989723296,0.9760444141147592
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,1,96,0.07976186453225968,0.09834419779582565,0.9756151587314504
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,2,96,0.07721397581674024,0.0951662784192781,0.9771656517156693
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,3,96,0.0771932545710519,0.09671879668708694,0.9764145472151338
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,4,96,0.07947188751444435,0.10014814580548975,0.9747123614864408
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,5,96,0.07664703535230939,0.09644139314878263,0.9765496461946419
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,6,96,0.07690437371859672,0.09621402694190999,0.976660087008172
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,7,96,0.07760217318725497,0.09618975690909505,0.9766718605307498
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,8,96,0.07848624347757392,0.09725209963467511,0.9761537319505957
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,9,96,0.07757068281319662,0.09665798423876654,0.9764441968441474
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,0,96,0.20062773052141725,0.25782156680761303,0.8991076850114067
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,1,96,0.2703271514599152,0.35616103505293767,0.8074637938350283
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,2,96,0.25352666560722764,0.33662815252610706,0.8280031601069011
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,3,96,0.23207810221218395,0.3104282095336378,0.8537344796728339
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,4,96,0.23882062684639452,0.31136998664770316,0.8528456527709412
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,5,96,0.2052400133794732,0.2675545233787281,0.8913463810887119
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,6,96,0.22851698054420067,0.3110748889381257,0.8531244486403322
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,7,96,0.19541121933219338,0.25170714201722405,0.903836407925628
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,8,96,0.17777320904834293,0.23044804992509432,0.9193943145780286
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,9,96,0.1921776576389432,0.25485793197686735,0.9014138492950279
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,0,96,0.1884044335095091,0.24095787099048913,0.9118744511109145
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,1,96,0.17756766879008754,0.23204201842985175,0.9182753875941172
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,2,96,0.18482575771263052,0.23934455788637632,0.9130505749278273
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,3,96,0.19690887854106623,0.2439035715918751,0.9097066179608765
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,4,96,0.18542356239923294,0.23982136481328695,0.912703799687912
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,5,96,0.17022725038209688,0.2157862312393442,0.9293247976658923
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,6,96,0.19801200946454914,0.2453502261218174,0.9086323351244013
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,7,96,0.20874635404566552,0.26997898531636916,0.8893683162951754
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,8,96,0.15816401275454897,0.19515347148716136,0.9421941006051818
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,9,96,0.1810890798913193,0.24536614402334458,0.9086204791852882
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,0,96,0.1771199813301223,0.22637030367469468,0.9222216891102261
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,1,96,0.16169778549921496,0.21008455924876268,0.9330103253992658
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,2,96,0.1642707997806878,0.20985709981597128,0.9331553068736352
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,3,96,0.1746386096018203,0.22572869471189957,0.9226619636455624
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,4,96,0.1733324985072018,0.22327961783288214,0.9243310407507931
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,5,96,0.14592549608396158,0.19094509396972129,0.9446603243807686
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,6,96,0.16316765812181008,0.22323208587647597,0.9243632542674017
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,7,96,0.1756177224785981,0.2320085288576043,0.9182989757772082
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,8,96,0.1719259233500272,0.22314257236734622,0.9244239010427479
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,9,96,0.15938410134060102,0.20198994071928675,0.938073136545507
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,0,96,0.15553229488999343,0.2065798931322088,0.9352267486663552
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,1,96,0.15062998365947575,0.2019252158374912,0.9381128174000608
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,2,96,0.14574115557450926,0.1925668637805418,0.9437162901941029
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,3,96,0.139044371559938,0.19030174234641548,0.9450326082766161
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,4,96,0.15503931335557466,0.2089707171645042,0.9337187840971151
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,5,96,0.14692748328276206,0.191284957825334,0.9444631504884564
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,6,96,0.1438816276059994,0.18716706363743926,0.9468285560451258
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,7,96,0.13825137843668547,0.18594111472903493,0.9475228233929971
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,8,96,0.15277013359772185,0.20996610761026308,0.9330858454636427
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,9,96,0.1413283716159648,0.1898641997939414,0.9452850802087488
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,0,96,0.1406586628775973,0.19147608464673463,0.944352113169666
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,1,96,0.1394825707119437,0.1901702803855276,0.9451085258702308
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,2,96,0.1417164668157099,0.19318275705670138,0.9433556861681097
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,3,96,0.1393999106573311,0.19277465185235168,0.943594759489821
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,4,96,0.14084969971687758,0.18974313179598057,0.945354836527392
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,5,96,0.13803082973875894,0.18923811507301486,0.9456453344828831
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,6,96,0.13691174826352112,0.1866546541776196,0.9471192936900329
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,7,96,0.13679622472176045,0.1870007294164728,0.9469230203235016
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,8,96,0.1403404271729369,0.19233100077445722,0.9438540824884031
+conventional_plus_dynamic_hypergraph,M6,M6 Conventional + dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,9,96,0.1375754770997284,0.19036333946834022,0.9449970186802875
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,0,96,0.11750976982433863,0.14638075483203825,0.9459755426381597
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,1,96,0.1363316464120862,0.17478225998500468,0.9229775817456912
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,2,96,0.13272717128722333,0.18168198596667642,0.9167764598569796
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,3,96,0.12375991986642994,0.16630621443026644,0.9302668305704339
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,4,96,0.13893977178169067,0.1675163336391093,0.9292483182863768
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,5,96,0.11573339143325717,0.1486760266180689,0.9442680369160961
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,6,96,0.12465023631393744,0.15904585341723326,0.9362225500808373
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,7,96,0.12773085799885683,0.1666570834325426,0.929972277323084
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,8,96,0.14809937668581988,0.18401983956411458,0.9146208662444135
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,9,96,0.11730400241607712,0.1505552243896351,0.9428502796369158
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,0,96,0.11733778793723859,0.14663747264971333,0.9457858837947171
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,1,96,0.11755207590397794,0.15603385397680603,0.9386153025279557
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,2,96,0.11139378685377317,0.13836145416111795,0.951732735730173
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,3,96,0.11016727731676636,0.1385920653934994,0.9515717046174271
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,4,96,0.09598206426573967,0.12901154756387764,0.9580357352341982
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,5,96,0.1076923549425891,0.1300314769143378,0.9573695968788682
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,6,96,0.10865126497115078,0.1320034288413504,0.9560667963692921
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,7,96,0.1045943324596856,0.13336325931711343,0.9551569802578996
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,8,96,0.11086146448328461,0.1356463574459435,0.953608467340096
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,9,96,0.10741960233910726,0.13930950578030388,0.9510690157451429
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,0,96,0.09183527675342694,0.11497636914663771,0.9666696688544699
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,1,96,0.08855996855536909,0.10838995383133342,0.9703789457635955
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,2,96,0.09676487045322252,0.12550413709665914,0.9602864662390029
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,3,96,0.0917816364624996,0.11675810103399265,0.9656286575619776
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,4,96,0.092352312755704,0.11201739384217226,0.968363139658751
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,5,96,0.09827929576983822,0.12290260937256259,0.9619158158972655
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,6,96,0.09467919233735304,0.12099984013597447,0.9630859206192275
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,7,96,0.09972530807980672,0.12336568817859792,0.9616282841114207
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,8,96,0.09305939872072383,0.11288217450249108,0.967872777397302
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,9,96,0.08929245599953979,0.10964693022594932,0.9696879433924946
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,0,96,0.07980599779024089,0.10043708373194661,0.9745662360065951
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,1,96,0.08401612407271364,0.10338883382211331,0.9730493203286741
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,2,96,0.08463434997801626,0.10387968244684577,0.9727928108808589
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,3,96,0.0785332385285775,0.0999518320128281,0.9748114036919167
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,4,96,0.08348840072694379,0.10262014753416455,0.9734485821076324
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,5,96,0.07678455238040781,0.0976633154623247,0.9759516449127572
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,6,96,0.07895270484917281,0.09929222824896995,0.9751427567302943
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,7,96,0.07863112879923258,0.09551487447923157,0.9769980599440322
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,8,96,0.08499233602643674,0.10340666267683392,0.9730400245243879
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,9,96,0.08150084463991254,0.09807766617850905,0.9757471548046392
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,0,96,0.07265947269699785,0.08924791424222127,0.9799174619128278
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,1,96,0.07375778006029506,0.09083058307431358,0.9791988831851415
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,2,96,0.0735949273375728,0.09070113052208081,0.9792581328056735
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,3,96,0.07155484755914465,0.08898274000972882,0.980036623470206
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,4,96,0.07415789233046766,0.09132539959897114,0.9789716299455069
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,5,96,0.07231601395886302,0.08930112044045901,0.9798935098907391
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,6,96,0.07177585833008328,0.08999910820530664,0.9795779723023302
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,7,96,0.07210293172476472,0.08785705749355312,0.9805385248371
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,8,96,0.07360077047736781,0.09048138731578044,0.9793585144247963
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,9,96,0.07357886183037694,0.09088016538049616,0.9791761672934741
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,0,96,0.1952217932855843,0.25940692359963846,0.8978630871309308
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,1,96,0.23447785143055122,0.31466510689060817,0.8497146060606673
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,2,96,0.24094076858133592,0.3139857331882302,0.8503628490559427
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,3,96,0.21925979766552398,0.2966869264885786,0.866396935584661
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,4,96,0.2153989057499909,0.27011751527228905,0.8892547538696429
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,5,96,0.19529367994480315,0.2522774109268746,0.9034001769293027
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,6,96,0.227219424224305,0.2954633871069803,0.8674966236617987
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,7,96,0.2213918273776803,0.2831843150228927,0.8782811079526229
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,8,96,0.2232439576622857,0.27865069885867083,0.8821472085443696
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,9,96,0.18520729111126025,0.2517787083281036,0.9037817169713793
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,0,96,0.1779181645628692,0.219077248209459,0.9271525834148067
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,1,96,0.16826181719365055,0.21703304453074887,0.9285057152213191
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,2,96,0.19035506883654474,0.23419530486663626,0.91675158593507
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,3,96,0.17723929552708992,0.2194404640881697,0.9269108305849044
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,4,96,0.17006027915835276,0.21822184375456882,0.9277203498095457
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,5,96,0.19132360571077078,0.24241921523731957,0.9108022945832892
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,6,96,0.18455160376258087,0.2347102829048128,0.9163850692778313
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,7,96,0.19941058526441693,0.2549169596644855,0.9013681768973268
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,8,96,0.15595484497973297,0.20229325622793956,0.9378870136036812
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,9,96,0.1873219255195436,0.25744809305646177,0.8993997733747365
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,0,96,0.1699621524551327,0.21506657216279726,0.9297954230312959
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,1,96,0.1381997356338657,0.17491223800119662,0.9535634449437357
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,2,96,0.12342100845204673,0.16666050768828825,0.9578415144558178
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,3,96,0.1468130178284273,0.18764137878447346,0.9465587224877532
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,4,96,0.14706469471301212,0.19204864723163884,0.9440188126887336
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,5,96,0.1289019552970174,0.16606942740516475,0.9581400238124369
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,6,96,0.14770469197357328,0.19794359140340206,0.9405293764986168
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,7,96,0.14145086830900924,0.1847846670945883,0.9481735496968594
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,8,96,0.14868683489752518,0.19397041755720829,0.9428928348633784
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,9,96,0.15720434427325466,0.20429046924419825,0.9366544935926475
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,0,96,0.14101086360612625,0.178104823398132,0.9518528081114906
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,1,96,0.1321087690977409,0.16402592577074615,0.9591638683098946
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,2,96,0.12870244243758447,0.16932860337750175,0.9564808651502393
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,3,96,0.1266248727091411,0.1584529129687791,0.961891657866655
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,4,96,0.13196553933221802,0.17136881908156748,0.9554258358172496
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,5,96,0.13155703032087382,0.16635347868742478,0.9579967036484563
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,6,96,0.1342090860788269,0.17039325149376464,0.955931894435738
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,7,96,0.1291549028234292,0.16866330530901935,0.9568221697699574
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,8,96,0.13409309359591096,0.17522304750711765,0.9533982678679975
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,9,96,0.1241773584876933,0.16311191398953517,0.9596177076881509
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,0,96,0.11964279179381453,0.15372932938222128,0.9641298604931944
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,1,96,0.11994868816318571,0.1560753820663999,0.9630266830346885
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,2,96,0.12535798342713803,0.15972270153780924,0.9612784356154926
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,3,96,0.12391552010507745,0.15923483113221926,0.9615146231311317
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,4,96,0.12032192827908207,0.15580787439378768,0.9631533163285623
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,5,96,0.12792834000492403,0.16330583788882003,0.9595216295220453
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,6,96,0.12411002450648778,0.15879509758451896,0.9617268875455718
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,7,96,0.1201892332616244,0.15564335649074573,0.963231088247951
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,8,96,0.12199995742106122,0.15623668606544397,0.9629502196530176
+geometry_plus_dynamic_hypergraph,M7,M7 Geometric-potential dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,9,96,0.1227041416209901,0.1578910938085217,0.9621614167515928
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,0,96,0.11396289787283191,0.1352959446375087,0.9538478425860487
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,1,96,0.10655580009561906,0.14449452823226655,0.9473588641565304
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,2,96,0.12681225328432383,0.17152785575732848,0.9258191567355167
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,3,96,0.10539250263406487,0.15129315832511867,0.9422886774571282
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,4,96,0.12867596835072018,0.15276837623380143,0.9411577360434719
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,5,96,0.10526569382546569,0.1399478149738898,0.950619589825917
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,6,96,0.12033376394425398,0.15701105350887068,0.9378440220441205
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,7,96,0.10492696908010855,0.12777115048247373,0.9588387969866
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,8,96,0.11642012898016767,0.15313240046715793,0.9408769772778497
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,48,9,96,0.11881848865032651,0.1478277926579156,0.9449021524564875
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,0,96,0.10382041324674902,0.13109059189057323,0.9566723137846277
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,1,96,0.10522982160830906,0.1415491667188763,0.9494830545271958
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,2,96,0.10298455201077365,0.12766462449191374,0.9589074026158753
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,3,96,0.10656047746355096,0.13205040386587788,0.9560355224767294
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,4,96,0.0881123576953577,0.11682689178934648,0.9655881442765167
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,5,96,0.10569827486100077,0.12926715104088565,0.9578692875353119
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,6,96,0.10016105767433636,0.12395763242225256,0.9612591634808018
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,7,96,0.08888761525419947,0.11908013314772431,0.9642479398853763
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,8,96,0.10478075687355243,0.13524557165598453,0.9538822026549125
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,96,9,96,0.09937849377299068,0.12842810733574436,0.9584144343260819
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,0,96,0.0833220503745019,0.10420952723915244,0.9726197568812174
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,1,96,0.08338118895231732,0.10477253961465494,0.9723231034267673
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,2,96,0.07297971481809591,0.09580045074914717,0.9768603090818313
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,3,96,0.07919966763930482,0.10232851584255337,0.9735992782919737
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,4,96,0.08355275524274415,0.10404365947018253,0.972706848448808
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,5,96,0.08157830320255464,0.10142812289987423,0.9740618364008569
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,6,96,0.0767728117096082,0.10866320253225224,0.9702294094533707
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,7,96,0.08407554295558271,0.10657497379840708,0.9713626440371945
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,8,96,0.07503886674202083,0.0955196253715575,0.976995771662571
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,192,9,96,0.08242386220484445,0.10430344258893072,0.97257038358718
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,0,96,0.07665363166698992,0.09671178196017075,0.9764179682566793
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,1,96,0.07253702916696046,0.09303480488250283,0.9781770553566422
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,2,96,0.0778218030320028,0.09666655163104815,0.9764400208673433
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,3,96,0.06857799750945988,0.08469632098345448,0.981913624604788
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,4,96,0.0768933032089708,0.09472350772631823,0.9773776356368583
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,5,96,0.0649181922391548,0.08250303448122677,0.9828382214635243
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,6,96,0.07215297994298339,0.09040255743095976,0.9793944656223345
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,7,96,0.0761962205239241,0.09435775442504157,0.9775520005894779
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,8,96,0.06679632617707947,0.08620032446043879,0.9812655801079265
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,288,9,96,0.0741537018444882,0.090285429161649,0.9794478253314615
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,0,96,0.06362313434458654,0.07954806659990084,0.9840455548204041
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,1,96,0.0630299746075658,0.0791637542181643,0.9841993405720287
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,2,96,0.06263456639651416,0.07919496791667134,0.9841868779429761
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,3,96,0.061754477337428476,0.07964407441772804,0.98400702023674
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,4,96,0.06626080233288749,0.08207092459859121,0.9830175204211083
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,5,96,0.0643306531602028,0.08036034143573847,0.983718065797483
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,6,96,0.06433068989965997,0.07997469315372203,0.9838739644206045
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,7,96,0.06447428734580503,0.08129382791915393,0.9833375984479574
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,8,96,0.06501586412632272,0.08025450609285517,0.9837609244842476
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,annual_total_hvac_kwh_pct_change,Total HVAC,384,9,96,0.06544068067532327,0.0820716323457938,0.9830172275194675
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,0,96,0.18524398795568767,0.2562194860410548,0.9003576614057788
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,1,96,0.16595616399773025,0.2207420531989862,0.9260412170376999
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,2,96,0.19018426730517338,0.26341691049312366,0.894680957033722
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,3,96,0.16669638564911907,0.23166273263777942,0.9185423362389915
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,4,96,0.1895700491081065,0.23427609186230117,0.9166941420059481
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,5,96,0.18687841870312727,0.24566434873686144,0.9083982287774192
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,6,96,0.1800261147678651,0.2372968753264644,0.9145319806696717
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,7,96,0.17146725426309603,0.21598134878247763,0.9291969284656842
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,8,96,0.1489734235647544,0.1979367386531019,0.9405334941391602
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,48,9,96,0.1891287630046987,0.25991043027762,0.8974662085410922
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,0,96,0.13715347089675656,0.18313836593787766,0.9490929102392446
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,1,96,0.14127381634057282,0.18204274497081235,0.9497001892076974
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,2,96,0.15136001377748803,0.19048496260721381,0.9449267134181693
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,3,96,0.13533277246578243,0.17606559049617104,0.9529490306047584
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,4,96,0.14384266304166712,0.19750038885404828,0.9407953919229894
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,5,96,0.12677119051869468,0.1576597459433852,0.9622722204960272
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,6,96,0.12906411066770254,0.1613350023978768,0.9604927500370396
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,7,96,0.17410893784395007,0.2149402597356968,0.9298778636108727
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,8,96,0.1546772097908761,0.2036158741675144,0.9370721539222716
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,96,9,96,0.14870924733711607,0.19488639681329573,0.9423522113222508
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,0,96,0.11926712136733698,0.1449281411238968,0.9681195058597876
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,1,96,0.12657438449071237,0.1618572955098533,0.9602365407303506
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,2,96,0.10767168011745147,0.137453826475724,0.9713230295277908
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,3,96,0.10558026563517207,0.13932838232574501,0.9705355193860403
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,4,96,0.10333885649523226,0.13425140905082028,0.9726437032832765
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,5,96,0.10856792759222879,0.1380436287961939,0.9710764007963978
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,6,96,0.10840425560833357,0.1401361163706679,0.9701928978683629
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,7,96,0.11264015862989486,0.14701102767900054,0.9671965571133694
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,8,96,0.11271764614124598,0.1399703895475071,0.9702633567267058
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,192,9,96,0.09748122801259895,0.12281404983236416,0.977106314858323
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,0,96,0.0944184793571166,0.12574655971963505,0.9759999677863883
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,1,96,0.08894666879567324,0.11639104780554148,0.9794383124096016
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,2,96,0.09770136261439166,0.12211165736698734,0.9773674310574135
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,3,96,0.09776014336147186,0.1292634245059005,0.9746387348270835
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,4,96,0.09745282960702545,0.12218993035665891,0.9773384070208743
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,5,96,0.09889097298035761,0.1230741531285491,0.9770092408082748
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,6,96,0.09367582147937319,0.11507708202627509,0.979899943295289
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,7,96,0.0944335722088923,0.1192706753229619,0.9784082940537505
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,8,96,0.1007349135264131,0.12561001958582638,0.97605205968445
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,288,9,96,0.10364924817456415,0.1253392477354118,0.9761551953903387
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,0,96,0.09153080461577083,0.11369943430824593,0.9803783191158219
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,1,96,0.08674686674395875,0.11074303883210952,0.9813854529243363
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,2,96,0.0882564931904814,0.1094182994621927,0.981828134146465
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,3,96,0.0893981201851206,0.10974705543377648,0.9817187724713758
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,4,96,0.09046656096149246,0.11232371351680928,0.9808502765380126
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,5,96,0.08877815044618582,0.11144249984501867,0.9811495686973408
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,6,96,0.08940715600975109,0.1108492138952708,0.9813497423610182
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,7,96,0.0887527584452118,0.11025245087963584,0.9815500112612657
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,8,96,0.08553562314031708,0.10800785132740348,0.9822936007201486
+raytrace_dynamic_hypergraph,M8,M8 Ray-traced dynamic HG,peak_cooling_kw_pct_change,Peak cooling,384,9,96,0.08865833249434017,0.11132643527792535,0.9811888127531964

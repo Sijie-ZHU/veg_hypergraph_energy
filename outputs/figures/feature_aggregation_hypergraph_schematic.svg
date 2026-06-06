@@ -1,0 +1,1566 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1296 547.2">
+  <!-- Generator: Adobe Illustrator 29.0.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 186)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #d5ecea;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10, .st11, .st12, .st13, .st14, .st15, .st16, .st17, .st18, .st19, .st20, .st21, .st22, .st23, .st24, .st25, .st26, .st27, .st28 {
+        stroke: #fff;
+      }
+
+      .st0, .st1, .st5, .st6, .st13, .st17, .st23, .st27 {
+        stroke-width: .5px;
+      }
+
+      .st1, .st2 {
+        fill: #c8b5df;
+      }
+
+      .st29 {
+        fill: #111;
+        font-size: 22px;
+      }
+
+      .st29, .st30, .st31, .st32, .st33, .st34, .st35, .st36, .st37, .st38, .st39, .st40, .st41, .st42, .st43, .st44, .st45, .st46, .st47, .st48, .st49, .st50, .st51, .st52, .st53, .st54, .st55, .st56, .st57, .st58, .st59, .st60, .st61, .st62 {
+        isolation: isolate;
+      }
+
+      .st29, .st30, .st31, .st33, .st34, .st41, .st45, .st50, .st53, .st54, .st55, .st57, .st59, .st61, .st62 {
+        font-family: Arial-BoldMT, Arial;
+        font-weight: 700;
+      }
+
+      .st63, .st64, .st65, .st66, .st39, .st40, .st67, .st68, .st60 {
+        fill: none;
+      }
+
+      .st63, .st69, .st70, .st68, .st71, .st72 {
+        stroke: #6c7378;
+      }
+
+      .st63, .st69, .st70, .st71, .st73, .st74, .st72 {
+        stroke-width: .8px;
+      }
+
+      .st75, .st76, .st37, .st38, .st77, .st48, .st78, .st51, .st74, .st79, .st80, .st81 {
+        fill: #fff;
+      }
+
+      .st75, .st82, .st39, .st40, .st51, .st80, .st83 {
+        stroke: #1d5f8d;
+      }
+
+      .st2, .st9, .st10, .st11, .st12, .st15, .st68, .st18, .st25, .st26 {
+        stroke-width: .6px;
+      }
+
+      .st64, .st65, .st66, .st84, .st39, .st40, .st67, .st85, .st86 {
+        stroke-linejoin: round;
+      }
+
+      .st64, .st66, .st84, .st39, .st40, .st67, .st85, .st86 {
+        stroke-linecap: round;
+      }
+
+      .st64, .st66, .st84, .st78, .st85, .st60, .st87 {
+        stroke: #0d3b66;
+      }
+
+      .st64, .st67, .st85, .st86 {
+        stroke-width: 3px;
+      }
+
+      .st88, .st89, .st90, .st91, .st82, .st92, .st93, .st78, .st94, .st79, .st80, .st83, .st81 {
+        stroke-width: 1.2px;
+      }
+
+      .st88, .st31, .st53, .st62 {
+        fill: #d47a27;
+      }
+
+      .st88, .st95, .st93, .st77, .st48 {
+        stroke: #d47a27;
+      }
+
+      .st3 {
+        fill: #e1d8ed;
+      }
+
+      .st3, .st4, .st7, .st8, .st14, .st16, .st19, .st20, .st21, .st22, .st24, .st28 {
+        stroke-width: .4px;
+      }
+
+      .st4 {
+        fill: #b2c3d0;
+      }
+
+      .st5, .st26 {
+        fill: #8bc1de;
+      }
+
+      .st6, .st69, .st92, .st18 {
+        fill: #e8dff4;
+      }
+
+      .st30, .st90, .st59 {
+        fill: #65a84a;
+      }
+
+      .st30, .st34, .st43, .st50, .st57 {
+        font-size: 10.5px;
+      }
+
+      .st89, .st90 {
+        stroke: #2e7d44;
+      }
+
+      .st89, .st72 {
+        fill: #ddefd8;
+      }
+
+      .st31, .st47 {
+        font-size: 10.2px;
+      }
+
+      .st7 {
+        fill: #fff7d8;
+      }
+
+      .st65 {
+        stroke: #80522e;
+        stroke-linecap: square;
+      }
+
+      .st65, .st40 {
+        stroke-width: 1.4px;
+      }
+
+      .st32, .st35, .st36, .st42, .st43, .st44, .st46, .st47, .st49, .st52, .st56, .st58 {
+        font-family: ArialMT, Arial;
+      }
+
+      .st32, .st36, .st46, .st56, .st57 {
+        fill: #222;
+      }
+
+      .st32, .st49 {
+        font-size: 8.6px;
+      }
+
+      .st66, .st84, .st60 {
+        stroke-width: 2px;
+      }
+
+      .st8 {
+        fill: #fbf1ff;
+      }
+
+      .st91, .st92, .st38, .st79 {
+        stroke: #7451a6;
+      }
+
+      .st91, .st50, .st61 {
+        fill: #7451a6;
+      }
+
+      .st9, .st17 {
+        fill: #cde8c6;
+      }
+
+      .st33, .st46 {
+        font-size: 10px;
+      }
+
+      .st33, .st86, .st54, .st55 {
+        fill: #1d7a78;
+      }
+
+      .st95 {
+        fill: #fffdf7;
+      }
+
+      .st34, .st41, .st83 {
+        fill: #1d5f8d;
+      }
+
+      .st35 {
+        font-size: 7.5px;
+      }
+
+      .st35, .st42, .st43, .st49, .st58 {
+        fill: #6c7378;
+      }
+
+      .st10, .st71, .st27 {
+        fill: #cfe3f2;
+      }
+
+      .st36, .st58 {
+        font-size: 8.4px;
+      }
+
+      .st70 {
+        fill: #f7e5c8;
+      }
+
+      .st11, .st96, .st13 {
+        fill: #a9d39e;
+      }
+
+      .st37, .st38, .st48, .st51 {
+        opacity: 1;
+        stroke-width: .9px;
+      }
+
+      .st37, .st81 {
+        stroke: #65a84a;
+      }
+
+      .st84, .st45, .st47, .st85 {
+        fill: #0d3b66;
+      }
+
+      .st96 {
+        stroke: #347d43;
+      }
+
+      .st82 {
+        fill: #d7e8f4;
+      }
+
+      .st12 {
+        fill: #eaf5e6;
+      }
+
+      .st93 {
+        fill: #f8e2c8;
+      }
+
+      .st39 {
+        opacity: .3;
+        stroke-width: 4.2px;
+      }
+
+      .st40 {
+        opacity: .9;
+      }
+
+      .st41, .st53, .st59, .st61 {
+        font-size: 9.1px;
+      }
+
+      .st42 {
+        font-size: 7.4px;
+      }
+
+      .st14 {
+        fill: #e0f5ff;
+      }
+
+      .st15 {
+        fill: #e9f3f8;
+      }
+
+      .st44 {
+        font-size: 7.8px;
+      }
+
+      .st44, .st52 {
+        fill: #333;
+      }
+
+      .st45, .st55 {
+        font-size: 13px;
+      }
+
+      .st16 {
+        fill: #d6e8d2;
+      }
+
+      .st94, .st97, .st67, .st86, .st98 {
+        stroke: #1d7a78;
+      }
+
+      .st94, .st98 {
+        fill: #fbfdfd;
+      }
+
+      .st97, .st73 {
+        fill: #f7fafa;
+      }
+
+      .st19 {
+        fill: #efffe9;
+      }
+
+      .st73, .st74 {
+        stroke: #c9d1d5;
+      }
+
+      .st52 {
+        font-size: 8.2px;
+      }
+
+      .st54 {
+        font-size: 12.5px;
+      }
+
+      .st20 {
+        fill: #beceba;
+      }
+
+      .st98, .st87 {
+        stroke-width: 1.3px;
+      }
+
+      .st21 {
+        fill: #d4c5ac;
+      }
+
+      .st56 {
+        font-size: 9.4px;
+      }
+
+      .st22 {
+        fill: #c8c0d2;
+      }
+
+      .st23 {
+        fill: #a6d3ce;
+      }
+
+      .st24 {
+        fill: #c9dceb;
+      }
+
+      .st25 {
+        fill: #f4eef8;
+      }
+
+      .st28 {
+        fill: #f0dec2;
+      }
+
+      .st60 {
+        opacity: .6;
+      }
+
+      .st87 {
+        fill: #fbfcfd;
+      }
+
+      .st62 {
+        font-size: 9px;
+      }
+    </style>
+  </defs>
+  <g id="figure_1">
+    <g id="patch_1">
+      <path class="st76" d="M0,547.2h1296V0H0v547.2Z"/>
+    </g>
+    <g id="axes_1">
+      <g id="patch_2">
+        <path class="st98" d="M28.8,75.6h407.5c5.8,0,8.6,2.9,8.6,8.6v252.7c0,5.8-2.9,8.6-8.6,8.6H28.8c-5.8,0-8.6-2.9-8.6-8.6V84.2c0-5.8,2.9-8.6,8.6-8.6Z"/>
+      </g>
+      <g id="patch_3">
+        <path class="st37" d="M43.9,148.3h67.7c4.3,0,6.5,2.2,6.5,6.5v112.3c0,4.3-2.2,6.5-6.5,6.5H43.9c-4.3,0-6.5-2.2-6.5-6.5v-112.3c0-4.3,2.2-6.5,6.5-6.5Z"/>
+      </g>
+      <g id="patch_4">
+        <path class="st51" d="M140.4,148.3h67.7c4.3,0,6.5,2.2,6.5,6.5v112.3c0,4.3-2.2,6.5-6.5,6.5h-67.7c-4.3,0-6.5-2.2-6.5-6.5v-112.3c0-4.3,2.2-6.5,6.5-6.5Z"/>
+      </g>
+      <g id="patch_5">
+        <path class="st38" d="M244.1,148.3h67.7c4.3,0,6.5,2.2,6.5,6.5v112.3c0,4.3-2.2,6.5-6.5,6.5h-67.7c-4.3,0-6.5-2.2-6.5-6.5v-112.3c0-4.3,2.2-6.5,6.5-6.5Z"/>
+      </g>
+      <g id="patch_6">
+        <path class="st48" d="M339.1,148.3h67.7c4.3,0,6.5,2.2,6.5,6.5v112.3c0,4.3-2.2,6.5-6.5,6.5h-67.7c-4.3,0-6.5-2.2-6.5-6.5v-112.3c0-4.3,2.2-6.5,6.5-6.5Z"/>
+      </g>
+      <g id="patch_7">
+        <path class="st75" d="M48.9,293h367.2c3.8,0,5.8,1.9,5.8,5.8v18.7c0,3.8-1.9,5.8-5.8,5.8H48.9c-3.8,0-5.8-1.9-5.8-5.8v-18.7c0-3.8,1.9-5.8,5.8-5.8Z"/>
+      </g>
+      <g id="patch_8">
+        <path class="st87" d="M483.8,75.6h198.7c5.8,0,8.6,2.9,8.6,8.6v252.7c0,5.8-2.9,8.6-8.6,8.6h-198.7c-5.8,0-8.6-2.9-8.6-8.6V84.2c0-5.8,2.9-8.6,8.6-8.6Z"/>
+      </g>
+      <g id="patch_9">
+        <path class="st77" d="M514.1,277.9h138.3c3.8,0,5.8,1.9,5.8,5.8v34.6c0,3.8-1.9,5.8-5.8,5.8h-138.3c-3.8,0-5.8-1.9-5.8-5.8v-34.6c0-3.8,1.9-5.8,5.8-5.8Z"/>
+      </g>
+      <g id="patch_10">
+        <path class="st98" d="M728.6,75.6h538.6c5.8,0,8.6,2.9,8.6,8.6v252.7c0,5.8-2.9,8.6-8.6,8.6h-538.6c-5.8,0-8.6-2.9-8.6-8.6V84.2c0-5.8,2.9-8.6,8.6-8.6Z"/>
+      </g>
+      <g id="patch_11">
+        <path class="st81" d="M743,134.6h139.7c4.8,0,7.2,2.4,7.2,7.2v122.4c0,4.8-2.4,7.2-7.2,7.2h-139.7c-4.8,0-7.2-2.4-7.2-7.2v-122.4c0-4.8,2.4-7.2,7.2-7.2Z"/>
+      </g>
+      <g id="patch_12">
+        <path class="st73" d="M751.7,169.2h122.4c2.9,0,4.3,1.4,4.3,4.3v20.2c0,2.9-1.4,4.3-4.3,4.3h-122.4c-2.9,0-4.3-1.4-4.3-4.3v-20.2c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_13">
+        <path class="st80" d="M914.4,134.6h139.7c4.8,0,7.2,2.4,7.2,7.2v122.4c0,4.8-2.4,7.2-7.2,7.2h-139.7c-4.8,0-7.2-2.4-7.2-7.2v-122.4c0-4.8,2.4-7.2,7.2-7.2Z"/>
+      </g>
+      <g id="patch_14">
+        <path class="st73" d="M923,169.2h122.4c2.9,0,4.3,1.4,4.3,4.3v20.2c0,2.9-1.4,4.3-4.3,4.3h-122.4c-2.9,0-4.3-1.4-4.3-4.3v-20.2c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_15">
+        <path class="st79" d="M1085.7,134.6h139.7c4.8,0,7.2,2.4,7.2,7.2v122.4c0,4.8-2.4,7.2-7.2,7.2h-139.7c-4.8,0-7.2-2.4-7.2-7.2v-122.4c0-4.8,2.4-7.2,7.2-7.2Z"/>
+      </g>
+      <g id="patch_16">
+        <path class="st73" d="M1094.4,169.2h122.4c2.9,0,4.3,1.4,4.3,4.3v20.2c0,2.9-1.4,4.3-4.3,4.3h-122.4c-2.9,0-4.3-1.4-4.3-4.3v-20.2c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_17">
+        <path class="st95" d="M779,285.8h437.8c3.8,0,5.8,1.9,5.8,5.8v46.1c0,3.8-1.9,5.8-5.8,5.8h-437.8c-3.8,0-5.8-1.9-5.8-5.8v-46.1c0-3.8,1.9-5.8,5.8-5.8Z"/>
+      </g>
+      <g id="patch_18">
+        <path class="st94" d="M28.8,381.6h486.7c5.8,0,8.6,2.9,8.6,8.6v110.9c0,5.8-2.9,8.6-8.6,8.6H28.8c-5.8,0-8.6-2.9-8.6-8.6v-110.9c0-5.8,2.9-8.6,8.6-8.6Z"/>
+      </g>
+      <g id="patch_19">
+        <path class="st74" d="M38.9,420.5h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3H38.9c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_20">
+        <path class="st74" d="M150.5,420.5h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3h-90.7c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_21">
+        <path class="st74" d="M262.1,420.5h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3h-90.7c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_22">
+        <path class="st74" d="M373.7,420.5h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3h-90.7c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_23">
+        <path class="st74" d="M38.9,450.7h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3H38.9c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_24">
+        <path class="st74" d="M150.5,450.7h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3h-90.7c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_25">
+        <path class="st74" d="M262.1,450.7h90.7c2.9,0,4.3,1.4,4.3,4.3v11.5c0,2.9-1.4,4.3-4.3,4.3h-90.7c-2.9,0-4.3-1.4-4.3-4.3v-11.5c0-2.9,1.4-4.3,4.3-4.3Z"/>
+      </g>
+      <g id="patch_26">
+        <path class="st78" d="M570.2,381.6h697c5.8,0,8.6,2.9,8.6,8.6v110.9c0,5.8-2.9,8.6-8.6,8.6h-697c-5.8,0-8.6-2.9-8.6-8.6v-110.9c0-5.8,2.9-8.6,8.6-8.6Z"/>
+      </g>
+      <g id="patch_27">
+        <path class="st97" d="M1094.4,484.5h155.5c3.8,0,5.8,1.9,5.8,5.8v30.3c0,3.8-1.9,5.8-5.8,5.8h-155.5c-3.8,0-5.8-1.9-5.8-5.8v-30.3c0-3.8,1.9-5.8,5.8-5.8Z"/>
+      </g>
+      <g id="text_1">
+        <text class="st29" transform="translate(303.3 31.6)"><tspan x="0" y="0">Feature aggregation from ray-traced dynamic hypergraph weights</tspan></text>
+      </g>
+      <g id="text_2">
+        <text class="st43" transform="translate(326.1 51)"><tspan x="0" y="0">Hyperedge weights are first computed at tree-window/facade-zone-time level, then summarized into physically interpretable feature blocks.</tspan></text>
+      </g>
+      <g id="text_3">
+        <text class="st55" transform="translate(33.1 94.7)"><tspan x="0" y="0">Ray-traced dynamic hyperedges</tspan></text>
+      </g>
+      <g id="text_4">
+        <text class="st58" transform="translate(33.1 110.2)"><tspan x="0" y="0">Each hyperedge links one tree, one window/facade, one affected zone and one time group.</tspan></text>
+      </g>
+      <g id="text_5">
+        <text class="st59" transform="translate(49 135.6)"><tspan x="0" y="0">Trees</tspan></text>
+      </g>
+      <g id="text_6">
+        <text class="st32" transform="translate(81.4 170)"><tspan x="0" y="0">tree_1</tspan></text>
+      </g>
+      <g id="text_7">
+        <text class="st32" transform="translate(81.4 198.8)"><tspan x="0" y="0">tree_2</tspan></text>
+      </g>
+      <g id="text_8">
+        <text class="st32" transform="translate(81.4 227.6)"><tspan x="0" y="0">tree_i</tspan></text>
+      </g>
+      <g id="text_9">
+        <text class="st32" transform="translate(81.4 256.4)"><tspan x="0" y="0">...</tspan></text>
+      </g>
+      <g id="text_10">
+        <text class="st41" transform="translate(145.4 135.6)"><tspan x="0" y="0">Windows / facades</tspan></text>
+      </g>
+      <g id="text_11">
+        <text class="st32" transform="translate(177.8 169.9)"><tspan x="0" y="0">window_j</tspan></text>
+      </g>
+      <g id="text_12">
+        <text class="st32" transform="translate(177.8 198.8)"><tspan x="0" y="0">facade_k</tspan></text>
+      </g>
+      <g id="text_13">
+        <text class="st32" transform="translate(177.8 227.6)"><tspan x="0" y="0">window_s</tspan></text>
+      </g>
+      <g id="text_14">
+        <text class="st32" transform="translate(177.8 256.4)"><tspan x="0" y="0">...</tspan></text>
+      </g>
+      <g id="text_15">
+        <text class="st61" transform="translate(249.1 135.6)"><tspan x="0" y="0">Thermal zones</tspan></text>
+      </g>
+      <g id="text_16">
+        <text class="st32" transform="translate(281.5 170)"><tspan x="0" y="0">zone_m</tspan></text>
+      </g>
+      <g id="text_17">
+        <text class="st32" transform="translate(281.5 198.8)"><tspan x="0" y="0">zone_p</tspan></text>
+      </g>
+      <g id="text_18">
+        <text class="st32" transform="translate(281.5 227.6)"><tspan x="0" y="0">core</tspan></text>
+      </g>
+      <g id="text_19">
+        <text class="st32" transform="translate(281.5 256.4)"><tspan x="0" y="0">...</tspan></text>
+      </g>
+      <g id="text_20">
+        <text class="st53" transform="translate(344.2 135.5)"><tspan x="0" y="0">Time groups</tspan></text>
+      </g>
+      <g id="text_21">
+        <text class="st32" transform="translate(376.6 169.9)"><tspan x="0" y="0">cooling</tspan></text>
+      </g>
+      <g id="text_22">
+        <text class="st32" transform="translate(376.6 198.7)"><tspan x="0" y="0">heating</tspan></text>
+      </g>
+      <g id="text_23">
+        <text class="st32" transform="translate(376.6 227.6)"><tspan x="0" y="0">peak</tspan></text>
+      </g>
+      <g id="text_24">
+        <text class="st32" transform="translate(376.6 256.4)"><tspan x="0" y="0">...</tspan></text>
+      </g>
+      <g id="text_25">
+        <text class="st47" transform="translate(54.7 310.8)"><tspan x="0" y="0">e = {tree_i, window_j/facade_k, zone_m, time_g}</tspan></text>
+      </g>
+      <g id="text_26">
+        <text class="st31" transform="translate(334.1 310.7)"><tspan x="0" y="0">weight: w_ijmg</tspan></text>
+      </g>
+      <g id="text_27">
+        <text class="st45" transform="translate(488.2 94.7)"><tspan x="0" y="0">Hyperedge-weight tensor</tspan></text>
+      </g>
+      <g id="text_28">
+        <text class="st46" transform="translate(488.2 112.1)"><tspan x="0" y="0">W[tree, window/facade, zone, time]</tspan></text>
+      </g>
+      <g id="text_29">
+        <text class="st49" transform="translate(488.2 126.7)"><tspan x="0" y="0">entries are ray-traced solar-blocking weights</tspan></text>
+      </g>
+      <g id="text_30">
+        <text class="st58" transform="translate(556.4 239.1)"><tspan x="0" y="0">time slices</tspan></text>
+      </g>
+      <g id="text_31">
+        <text class="st57" transform="translate(519.8 296.5)"><tspan x="0" y="0">Blocked fraction = 1 - tau^n</tspan></text>
+      </g>
+      <g id="text_32">
+        <text class="st58" transform="translate(519.8 312.5)"><tspan x="0" y="0">n = intersected tree canopies</tspan></text>
+      </g>
+      <g id="text_33">
+        <text class="st55" transform="translate(733 94.8)"><tspan x="0" y="0">Aggregation paths for surrogate learning</tspan></text>
+      </g>
+      <g id="text_34">
+        <text class="st49" transform="translate(733 111.6)"><tspan x="0" y="0">The same hyperedge tensor is summarized at complementary physical scales.</tspan></text>
+      </g>
+      <g id="text_35">
+        <text class="st30" transform="translate(747.4 153.1)"><tspan x="0" y="0">Whole-building indices</tspan></text>
+      </g>
+      <g id="text_36">
+        <text class="st36" transform="translate(756 185.8)"><tspan x="0" y="0">sum over trees, windows and zones</tspan></text>
+      </g>
+      <g id="text_37">
+        <text class="st35" transform="translate(747.4 257.5)"><tspan x="0" y="0">overall solar-blocking magnitude</tspan></text>
+      </g>
+      <g id="text_38">
+        <text class="st34" transform="translate(918.7 153.2)"><tspan x="0" y="0">Facade/window indices</tspan></text>
+      </g>
+      <g id="text_39">
+        <text class="st36" transform="translate(927.4 185.8)"><tspan x="0" y="0">group by facade x time group</tspan></text>
+      </g>
+      <g id="text_40">
+        <text class="st35" transform="translate(918.7 257.5)"><tspan x="0" y="0">where and when windows are shaded</tspan></text>
+      </g>
+      <g id="text_41">
+        <text class="st50" transform="translate(1090.1 153.2)"><tspan x="0" y="0">Zone-linked indices</tspan></text>
+      </g>
+      <g id="text_42">
+        <text class="st36" transform="translate(1098.7 185.8)"><tspan x="0" y="0">group by affected zone x time group</tspan></text>
+      </g>
+      <g id="text_43">
+        <text class="st35" transform="translate(1090.1 257.5)"><tspan x="0" y="0">delivery path to thermal zones</tspan></text>
+      </g>
+      <g id="text_44">
+        <text class="st62" transform="translate(787.7 304)"><tspan x="0" y="0">Time groups embedded in each shading index:</tspan></text>
+      </g>
+      <g id="text_45">
+        <text class="st52" transform="translate(787.7 319.9)"><tspan x="0" y="0">annual occupied, cooling occupied, heating occupied, transition occupied,</tspan></text>
+        <text class="st52" transform="translate(787.7 327.9)"><tspan x="0" y="0">peak-cooling top 5%, winter south-solar top 30%</tspan></text>
+      </g>
+      <g id="text_46">
+        <text class="st54" transform="translate(33.1 400.6)"><tspan x="0" y="0">Layout geometry descriptors</tspan></text>
+      </g>
+      <g id="text_47">
+        <text class="st36" transform="translate(41.8 432.7)"><tspan x="0" y="0">tree count</tspan></text>
+      </g>
+      <g id="text_48">
+        <text class="st36" transform="translate(153.4 432.7)"><tspan x="0" y="0">orientation distribution</tspan></text>
+      </g>
+      <g id="text_49">
+        <text class="st36" transform="translate(265 432.7)"><tspan x="0" y="0">near/far layer</tspan></text>
+      </g>
+      <g id="text_50">
+        <text class="st36" transform="translate(376.6 432.7)"><tspan x="0" y="0">corner positions</tspan></text>
+      </g>
+      <g id="text_51">
+        <text class="st36" transform="translate(41.8 463)"><tspan x="0" y="0">centroid and spread</tspan></text>
+      </g>
+      <g id="text_52">
+        <text class="st36" transform="translate(153.4 463)"><tspan x="0" y="0">facade entropy</tspan></text>
+      </g>
+      <g id="text_53">
+        <text class="st36" transform="translate(265 462.9)"><tspan x="0" y="0">nearest-neighbor spacing</tspan></text>
+      </g>
+      <g id="text_54">
+        <text class="st45" transform="translate(574.6 402.2)"><tspan x="0" y="0">Surrogate feature matrix</tspan></text>
+      </g>
+      <g id="text_55">
+        <text class="st56" transform="translate(574.6 418.6)"><tspan x="0" y="0">X = [building | facade/window | zone-linked | layout descriptors]</tspan></text>
+      </g>
+      <g id="text_56">
+        <text class="st42" transform="translate(618 480.7)"><tspan x="0" y="0">building</tspan></text>
+      </g>
+      <g id="text_57">
+        <text class="st42" transform="translate(765.6 480.7)"><tspan x="0" y="0">facade/window</tspan></text>
+      </g>
+      <g id="text_58">
+        <text class="st42" transform="translate(991.7 480.7)"><tspan x="0" y="0">zone-linked</tspan></text>
+      </g>
+      <g id="text_59">
+        <text class="st42" transform="translate(1178.4 480.7)"><tspan x="0" y="0">layout</tspan></text>
+      </g>
+      <g id="text_60">
+        <text class="st33" transform="translate(1100.2 500.8)"><tspan x="0" y="0">LightGBM surrogate</tspan></text>
+      </g>
+      <g id="text_61">
+        <text class="st44" transform="translate(1100.2 516.8)"><tspan x="0" y="0">predicts four energy-performance outputs</tspan></text>
+      </g>
+      <g id="patch_28">
+        <path class="st72" d="M527,162h75.6v54h-75.6v-54Z"/>
+      </g>
+      <g id="patch_29">
+        <path class="st60" d="M583.2,345.6c0,13.4,75.8,20.2,227.5,20.2v15.8"/>
+      </g>
+      <g id="patch_30">
+        <path class="st20" d="M527,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_31">
+        <path class="st16" d="M537.8,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_32">
+        <path class="st19" d="M548.6,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_33">
+        <path class="st20" d="M559.4,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_34">
+        <path class="st16" d="M570.2,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_35">
+        <path class="st19" d="M581,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_36">
+        <path class="st20" d="M591.8,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_37">
+        <path class="st16" d="M527,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_38">
+        <path class="st19" d="M537.8,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_39">
+        <path class="st20" d="M548.6,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_40">
+        <path class="st16" d="M559.4,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_41">
+        <path class="st19" d="M570.2,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_42">
+        <path class="st20" d="M581,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_43">
+        <path class="st16" d="M591.8,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_44">
+        <path class="st19" d="M527,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_45">
+        <path class="st20" d="M537.8,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_46">
+        <path class="st16" d="M548.6,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_47">
+        <path class="st19" d="M559.4,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_48">
+        <path class="st20" d="M570.2,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_49">
+        <path class="st16" d="M581,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_50">
+        <path class="st19" d="M591.8,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_51">
+        <path class="st20" d="M527,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_52">
+        <path class="st16" d="M537.8,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_53">
+        <path class="st19" d="M548.6,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_54">
+        <path class="st20" d="M559.4,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_55">
+        <path class="st16" d="M570.2,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_56">
+        <path class="st19" d="M581,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_57">
+        <path class="st20" d="M591.8,194.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_58">
+        <path class="st16" d="M527,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_59">
+        <path class="st19" d="M537.8,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_60">
+        <path class="st20" d="M548.6,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_61">
+        <path class="st16" d="M559.4,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_62">
+        <path class="st19" d="M570.2,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_63">
+        <path class="st20" d="M581,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_64">
+        <path class="st16" d="M591.8,205.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_65">
+        <path class="st71" d="M535.7,154.8h75.6v54h-75.6v-54Z"/>
+      </g>
+      <g id="patch_66">
+        <path class="st9" d="M758.9,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_67">
+        <path class="st11" d="M772.4,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_68">
+        <path class="st12" d="M785.9,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_69">
+        <path class="st9" d="M799.4,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_70">
+        <path class="st12" d="M812.9,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_71">
+        <path class="st12" d="M826.4,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_72">
+        <path class="st9" d="M839.9,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_73">
+        <path class="st11" d="M853.4,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_74">
+        <path class="st11" d="M758.9,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_75">
+        <path class="st12" d="M772.4,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_76">
+        <path class="st9" d="M785.9,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_77">
+        <path class="st11" d="M799.4,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_78">
+        <path class="st12" d="M812.9,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_79">
+        <path class="st9" d="M826.4,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_80">
+        <path class="st12" d="M839.9,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_81">
+        <path class="st12" d="M853.4,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_82">
+        <path class="st12" d="M758.9,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_83">
+        <path class="st9" d="M772.4,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_84">
+        <path class="st12" d="M785.9,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_85">
+        <path class="st12" d="M799.4,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_86">
+        <path class="st9" d="M812.9,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_87">
+        <path class="st11" d="M826.4,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_88">
+        <path class="st12" d="M839.9,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_89">
+        <path class="st9" d="M853.4,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_90">
+        <path class="st10" d="M930.2,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_91">
+        <path class="st26" d="M943.7,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_92">
+        <path class="st15" d="M957.2,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_93">
+        <path class="st10" d="M970.7,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_94">
+        <path class="st26" d="M984.2,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_95">
+        <path class="st15" d="M997.7,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_96">
+        <path class="st10" d="M1011.2,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_97">
+        <path class="st26" d="M1024.7,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_98">
+        <path class="st26" d="M930.2,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_99">
+        <path class="st15" d="M943.7,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_100">
+        <path class="st10" d="M957.2,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_101">
+        <path class="st26" d="M970.7,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_102">
+        <path class="st15" d="M984.2,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_103">
+        <path class="st10" d="M997.7,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_104">
+        <path class="st26" d="M1011.2,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_105">
+        <path class="st15" d="M1024.7,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_106">
+        <path class="st15" d="M930.2,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_107">
+        <path class="st10" d="M943.7,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_108">
+        <path class="st26" d="M957.2,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_109">
+        <path class="st15" d="M970.7,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_110">
+        <path class="st10" d="M984.2,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_111">
+        <path class="st26" d="M997.7,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_112">
+        <path class="st15" d="M1011.2,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_113">
+        <path class="st10" d="M1024.7,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_114">
+        <path class="st18" d="M1101.6,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_115">
+        <path class="st2" d="M1115.1,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_116">
+        <path class="st25" d="M1128.6,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_117">
+        <path class="st18" d="M1142.1,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_118">
+        <path class="st2" d="M1155.6,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_119">
+        <path class="st25" d="M1169.1,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_120">
+        <path class="st18" d="M1182.6,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_121">
+        <path class="st2" d="M1196.1,208.8h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_122">
+        <path class="st2" d="M1101.6,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_123">
+        <path class="st25" d="M1115.1,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_124">
+        <path class="st18" d="M1128.6,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_125">
+        <path class="st2" d="M1142.1,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_126">
+        <path class="st25" d="M1155.6,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_127">
+        <path class="st18" d="M1169.1,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_128">
+        <path class="st2" d="M1182.6,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_129">
+        <path class="st25" d="M1196.1,218.9h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_130">
+        <path class="st25" d="M1101.6,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_131">
+        <path class="st18" d="M1115.1,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_132">
+        <path class="st2" d="M1128.6,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_133">
+        <path class="st25" d="M1142.1,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_134">
+        <path class="st18" d="M1155.6,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_135">
+        <path class="st2" d="M1169.1,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_136">
+        <path class="st25" d="M1182.6,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="patch_137">
+        <path class="st18" d="M1196.1,229h13.5v10.1h-13.5v-10.1Z"/>
+      </g>
+      <g id="line2d_1">
+        <path class="st65" d="M427,469.2v10.3"/>
+      </g>
+      <g id="line2d_2">
+        <path class="st65" d="M452.2,465.5v14"/>
+      </g>
+      <g id="line2d_3">
+        <path class="st65" d="M484.6,460.8v18.7"/>
+      </g>
+      <g id="patch_138">
+        <path class="st17" d="M581.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_139">
+        <path class="st13" d="M594,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_140">
+        <path class="st17" d="M606.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_141">
+        <path class="st13" d="M618.5,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_142">
+        <path class="st17" d="M630.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_143">
+        <path class="st13" d="M643,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_144">
+        <path class="st17" d="M655.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_145">
+        <path class="st13" d="M667.5,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_146">
+        <path class="st27" d="M679.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_147">
+        <path class="st5" d="M692,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_148">
+        <path class="st27" d="M704.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_149">
+        <path class="st5" d="M716.5,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_150">
+        <path class="st27" d="M728.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_151">
+        <path class="st5" d="M741.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_152">
+        <path class="st27" d="M753.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_153">
+        <path class="st5" d="M765.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_154">
+        <path class="st27" d="M777.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_155">
+        <path class="st5" d="M790.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_156">
+        <path class="st27" d="M802.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_157">
+        <path class="st5" d="M814.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_158">
+        <path class="st27" d="M826.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_159">
+        <path class="st5" d="M839.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_160">
+        <path class="st27" d="M851.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_161">
+        <path class="st5" d="M863.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_162">
+        <path class="st27" d="M875.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_163">
+        <path class="st5" d="M888.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_164">
+        <path class="st6" d="M900.3,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_165">
+        <path class="st1" d="M912.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_166">
+        <path class="st6" d="M924.8,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_167">
+        <path class="st1" d="M937.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_168">
+        <path class="st6" d="M949.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_169">
+        <path class="st1" d="M961.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_170">
+        <path class="st6" d="M973.9,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_171">
+        <path class="st1" d="M986.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_172">
+        <path class="st6" d="M998.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_173">
+        <path class="st1" d="M1010.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_174">
+        <path class="st6" d="M1022.9,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_175">
+        <path class="st1" d="M1035.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_176">
+        <path class="st6" d="M1047.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_177">
+        <path class="st1" d="M1059.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_178">
+        <path class="st6" d="M1071.9,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_179">
+        <path class="st1" d="M1084.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_180">
+        <path class="st6" d="M1096.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_181">
+        <path class="st1" d="M1108.6,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_182">
+        <path class="st0" d="M1120.9,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_183">
+        <path class="st23" d="M1133.1,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_184">
+        <path class="st0" d="M1145.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_185">
+        <path class="st23" d="M1157.7,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_186">
+        <path class="st0" d="M1169.9,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_187">
+        <path class="st23" d="M1182.2,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_188">
+        <path class="st0" d="M1194.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_189">
+        <path class="st23" d="M1206.7,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_190">
+        <path class="st0" d="M1218.9,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_191">
+        <path class="st23" d="M1231.2,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_192">
+        <path class="st0" d="M1243.4,437.8h12.3v30.2h-12.3v-30.2Z"/>
+      </g>
+      <g id="patch_193">
+        <path class="st24" d="M535.7,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_194">
+        <path class="st14" d="M546.5,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_195">
+        <path class="st4" d="M557.3,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_196">
+        <path class="st24" d="M568.1,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_197">
+        <path class="st14" d="M578.9,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_198">
+        <path class="st4" d="M589.7,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_199">
+        <path class="st24" d="M600.5,154.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_200">
+        <path class="st14" d="M535.7,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_201">
+        <path class="st4" d="M546.5,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_202">
+        <path class="st24" d="M557.3,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_203">
+        <path class="st14" d="M568.1,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_204">
+        <path class="st4" d="M578.9,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_205">
+        <path class="st24" d="M589.7,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_206">
+        <path class="st14" d="M600.5,165.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_207">
+        <path class="st4" d="M535.7,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_208">
+        <path class="st24" d="M546.5,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_209">
+        <path class="st14" d="M557.3,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_210">
+        <path class="st4" d="M568.1,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_211">
+        <path class="st24" d="M578.9,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_212">
+        <path class="st14" d="M589.7,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_213">
+        <path class="st4" d="M600.5,176.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_214">
+        <path class="st24" d="M535.7,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_215">
+        <path class="st14" d="M546.5,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_216">
+        <path class="st4" d="M557.3,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_217">
+        <path class="st24" d="M568.1,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_218">
+        <path class="st14" d="M578.9,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_219">
+        <path class="st4" d="M589.7,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_220">
+        <path class="st24" d="M600.5,187.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_221">
+        <path class="st14" d="M535.7,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_222">
+        <path class="st4" d="M546.5,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_223">
+        <path class="st24" d="M557.3,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_224">
+        <path class="st14" d="M568.1,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_225">
+        <path class="st4" d="M578.9,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_226">
+        <path class="st24" d="M589.7,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_227">
+        <path class="st14" d="M600.5,198h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_228">
+        <path class="st69" d="M544.3,147.6h75.6v54h-75.6v-54Z"/>
+      </g>
+      <g id="patch_229">
+        <path class="st63" d="M758.9,208.8h108v30.2h-108v-30.2Z"/>
+      </g>
+      <g id="patch_230">
+        <path class="st63" d="M930.2,208.8h108v30.2h-108v-30.2Z"/>
+      </g>
+      <g id="patch_231">
+        <path class="st63" d="M1101.6,208.8h108v30.2h-108v-30.2Z"/>
+      </g>
+      <g id="patch_232">
+        <path class="st96" d="M427,458.1c1.9,0,3.7.8,5,2.1,1.3,1.3,2.1,3.1,2.1,5s-.8,3.7-2.1,5c-1.3,1.3-3.1,2.1-5,2.1s-3.7-.8-5-2.1-2.1-3.1-2.1-5,.8-3.7,2.1-5c1.3-1.3,3.1-2.1,5-2.1Z"/>
+      </g>
+      <g id="patch_233">
+        <path class="st96" d="M452.2,450.4c2.6,0,5.1,1,6.9,2.8,1.8,1.8,2.8,4.3,2.8,6.9s-1,5.1-2.8,6.9c-1.8,1.8-4.3,2.8-6.9,2.8s-5.1-1-6.9-2.8c-1.8-1.8-2.8-4.3-2.8-6.9s1-5.1,2.8-6.9c1.8-1.8,4.3-2.8,6.9-2.8Z"/>
+      </g>
+      <g id="patch_234">
+        <path class="st96" d="M484.6,440.6c3.4,0,6.7,1.4,9.2,3.8s3.8,5.7,3.8,9.2-1.4,6.7-3.8,9.2c-2.4,2.4-5.7,3.8-9.2,3.8s-6.7-1.4-9.2-3.8c-2.4-2.4-3.8-5.7-3.8-9.2s1.4-6.7,3.8-9.2,5.7-3.8,9.2-3.8Z"/>
+      </g>
+      <g id="patch_235">
+        <path class="st68" d="M581.8,437.8h98v30.2h-98v-30.2Z"/>
+      </g>
+      <g id="patch_236">
+        <path class="st68" d="M679.8,437.8h220.6v30.2h-220.6v-30.2Z"/>
+      </g>
+      <g id="patch_237">
+        <path class="st68" d="M900.3,437.8h220.6v30.2h-220.6v-30.2Z"/>
+      </g>
+      <g id="patch_238">
+        <path class="st68" d="M1120.9,437.8h134.8v30.2h-134.8v-30.2Z"/>
+      </g>
+      <g id="patch_239">
+        <path class="st39" d="M69.5,224.5c33.2-14.9,64.2-33.5,93.1-55.6"/>
+      </g>
+      <g id="patch_240">
+        <path class="st40" d="M69.5,224.5c33.2-14.9,64.2-33.5,93.1-55.6"/>
+      </g>
+      <g id="patch_241">
+        <path class="st39" d="M166.1,167.4c33.2-5.1,66.5-5.1,99.7,0"/>
+      </g>
+      <g id="patch_242">
+        <path class="st40" d="M166.1,167.4c33.2-5.1,66.5-5.1,99.7,0"/>
+      </g>
+      <g id="patch_243">
+        <path class="st39" d="M269.4,169.1c27.7,23.2,58.2,41.7,91.7,55.6"/>
+      </g>
+      <g id="patch_244">
+        <path class="st40" d="M269.4,169.1c27.7,23.2,58.2,41.7,91.7,55.6"/>
+      </g>
+      <g id="patch_245">
+        <path class="st8" d="M544.3,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_246">
+        <path class="st22" d="M555.1,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_247">
+        <path class="st3" d="M565.9,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_248">
+        <path class="st8" d="M576.7,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_249">
+        <path class="st22" d="M587.5,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_250">
+        <path class="st3" d="M598.3,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_251">
+        <path class="st8" d="M609.1,147.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_252">
+        <path class="st22" d="M544.3,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_253">
+        <path class="st3" d="M555.1,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_254">
+        <path class="st8" d="M565.9,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_255">
+        <path class="st22" d="M576.7,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_256">
+        <path class="st3" d="M587.5,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_257">
+        <path class="st8" d="M598.3,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_258">
+        <path class="st22" d="M609.1,158.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_259">
+        <path class="st3" d="M544.3,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_260">
+        <path class="st8" d="M555.1,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_261">
+        <path class="st22" d="M565.9,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_262">
+        <path class="st3" d="M576.7,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_263">
+        <path class="st8" d="M587.5,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_264">
+        <path class="st22" d="M598.3,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_265">
+        <path class="st3" d="M609.1,169.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_266">
+        <path class="st8" d="M544.3,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_267">
+        <path class="st22" d="M555.1,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_268">
+        <path class="st3" d="M565.9,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_269">
+        <path class="st8" d="M576.7,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_270">
+        <path class="st22" d="M587.5,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_271">
+        <path class="st3" d="M598.3,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_272">
+        <path class="st8" d="M609.1,180h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_273">
+        <path class="st22" d="M544.3,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_274">
+        <path class="st3" d="M555.1,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_275">
+        <path class="st8" d="M565.9,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_276">
+        <path class="st22" d="M576.7,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_277">
+        <path class="st3" d="M587.5,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_278">
+        <path class="st8" d="M598.3,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_279">
+        <path class="st22" d="M609.1,190.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_280">
+        <path class="st70" d="M553,140.4h75.6v54h-75.6v-54Z"/>
+      </g>
+      <g id="patch_281">
+        <path class="st89" d="M67.7,160.6c1.9,0,3.7.8,5.1,2.1,1.4,1.4,2.1,3.2,2.1,5.1s-.8,3.7-2.1,5.1c-1.4,1.4-3.2,2.1-5.1,2.1s-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_282">
+        <path class="st89" d="M67.7,189.4c1.9,0,3.7.8,5.1,2.1,1.4,1.4,2.1,3.2,2.1,5.1s-.8,3.7-2.1,5.1c-1.4,1.4-3.2,2.1-5.1,2.1s-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_283">
+        <path class="st90" d="M67.7,218.2c1.9,0,3.7.8,5.1,2.1,1.4,1.4,2.1,3.2,2.1,5.1s-.8,3.7-2.1,5.1c-1.4,1.4-3.2,2.1-5.1,2.1s-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_284">
+        <path class="st89" d="M67.7,247c1.9,0,3.7.8,5.1,2.1,1.4,1.4,2.1,3.2,2.1,5.1s-.8,3.7-2.1,5.1c-1.4,1.4-3.2,2.1-5.1,2.1s-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_285">
+        <path class="st83" d="M158.4,162h11.5v11.5h-11.5v-11.5Z"/>
+      </g>
+      <g id="patch_286">
+        <path class="st82" d="M158.4,190.8h11.5v11.5h-11.5v-11.5Z"/>
+      </g>
+      <g id="patch_287">
+        <path class="st82" d="M158.4,219.6h11.5v11.5h-11.5v-11.5Z"/>
+      </g>
+      <g id="patch_288">
+        <path class="st82" d="M158.4,248.4h11.5v11.5h-11.5v-11.5Z"/>
+      </g>
+      <g id="patch_289">
+        <path class="st91" d="M267.8,159.8l7.9,7.9-7.9,7.9-7.9-7.9,7.9-7.9Z"/>
+      </g>
+      <g id="patch_290">
+        <path class="st92" d="M267.8,188.6l7.9,7.9-7.9,7.9-7.9-7.9,7.9-7.9Z"/>
+      </g>
+      <g id="patch_291">
+        <path class="st92" d="M267.8,217.4l7.9,7.9-7.9,7.9-7.9-7.9,7.9-7.9Z"/>
+      </g>
+      <g id="patch_292">
+        <path class="st92" d="M267.8,246.2l7.9,7.9-7.9,7.9-7.9-7.9,7.9-7.9Z"/>
+      </g>
+      <g id="patch_293">
+        <path class="st93" d="M362.9,160.6c1.9,0,3.7.8,5.1,2.1,1.4,1.4,2.1,3.2,2.1,5.1s-.8,3.7-2.1,5.1c-1.4,1.4-3.2,2.1-5.1,2.1s-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_294">
+        <path class="st93" d="M362.9,189.4c1.9,0,3.7.8,5.1,2.1,1.4,1.4,2.1,3.2,2.1,5.1s-.8,3.7-2.1,5.1-3.2,2.1-5.1,2.1-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_295">
+        <path class="st88" d="M362.9,218.2c1.9,0,3.7.8,5.1,2.1s2.1,3.2,2.1,5.1-.8,3.7-2.1,5.1c-1.4,1.4-3.2,2.1-5.1,2.1s-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_296">
+        <path class="st93" d="M362.9,247c1.9,0,3.7.8,5.1,2.1s2.1,3.2,2.1,5.1-.8,3.7-2.1,5.1-3.2,2.1-5.1,2.1-3.7-.8-5.1-2.1c-1.4-1.4-2.1-3.2-2.1-5.1s.8-3.7,2.1-5.1c1.4-1.4,3.2-2.1,5.1-2.1Z"/>
+      </g>
+      <g id="patch_297">
+        <path class="st21" d="M553,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_298">
+        <path class="st28" d="M563.8,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_299">
+        <path class="st7" d="M574.6,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_300">
+        <path class="st21" d="M585.4,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_301">
+        <path class="st28" d="M596.2,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_302">
+        <path class="st7" d="M607,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_303">
+        <path class="st21" d="M617.8,140.4h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_304">
+        <path class="st28" d="M553,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_305">
+        <path class="st7" d="M563.8,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_306">
+        <path class="st21" d="M574.6,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_307">
+        <path class="st28" d="M585.4,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_308">
+        <path class="st7" d="M596.2,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_309">
+        <path class="st21" d="M607,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_310">
+        <path class="st28" d="M617.8,151.2h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_311">
+        <path class="st7" d="M553,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_312">
+        <path class="st21" d="M563.8,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_313">
+        <path class="st28" d="M574.6,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_314">
+        <path class="st7" d="M585.4,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_315">
+        <path class="st21" d="M596.2,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_316">
+        <path class="st28" d="M607,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_317">
+        <path class="st7" d="M617.8,162h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_318">
+        <path class="st21" d="M553,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_319">
+        <path class="st28" d="M563.8,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_320">
+        <path class="st7" d="M574.6,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_321">
+        <path class="st21" d="M585.4,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_322">
+        <path class="st28" d="M596.2,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_323">
+        <path class="st7" d="M607,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_324">
+        <path class="st21" d="M617.8,172.8h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_325">
+        <path class="st28" d="M553,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_326">
+        <path class="st7" d="M563.8,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_327">
+        <path class="st21" d="M574.6,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_328">
+        <path class="st28" d="M585.4,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_329">
+        <path class="st7" d="M596.2,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_330">
+        <path class="st21" d="M607,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_331">
+        <path class="st28" d="M617.8,183.6h10.8v10.8h-10.8v-10.8Z"/>
+      </g>
+      <g id="patch_332">
+        <path class="st64" d="M445,210.2h26.9"/>
+        <path class="st85" d="M462.2,205.4l9.6,4.8-9.6,4.8v-9.6Z"/>
+      </g>
+      <g id="patch_333">
+        <path class="st64" d="M691.2,210.2h25.4"/>
+        <path class="st85" d="M707,205.4l9.6,4.8-9.6,4.8v-9.6Z"/>
+      </g>
+      <g id="patch_334">
+        <path class="st67" d="M524.2,445.7c12.5,0,23.8,0,34.1,0"/>
+        <path class="st86" d="M548.6,440.9l9.6,4.8-9.6,4.8v-9.6Z"/>
+      </g>
+      <g id="patch_335">
+        <path class="st66" d="M810.7,365.8v13.6"/>
+        <path class="st84" d="M813.7,373.4l-3,6-3-6h6Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

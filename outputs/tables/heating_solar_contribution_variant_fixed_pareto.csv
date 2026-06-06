@@ -1,0 +1,5 @@
+﻿feature_set,feature_label,pareto_precision,pareto_recall,pareto_f1
+M7_annual_smoothed,M7 annual-smoothed ray-traced HG,0.8333333333333334,0.8333333333333334,0.8333333333333334
+M7_heating_load_plus,M7 + heating-load-weighted winter HG,0.8333333333333334,0.8333333333333334,0.8333333333333334
+M7_heating_solar_plus,M7 + heating-solar-contribution HG,0.7894736842105263,0.8333333333333334,0.8108108108108109
+M7_multiscale_solar_plus,M7 + representative + heating-solar HG,0.7894736842105263,0.8333333333333334,0.8108108108108109

@@ -1,0 +1,21 @@
+﻿model_key,model_label,target,target_label,split,n_numeric_features,n_categorical_features,MAE,RMSE,R2,Top10Overlap
+M7,M7 annual-smoothed ray-traced HG,annual_cooling_kwh_pct_change,Cooling,test,184,2,0.05441781484339898,0.06907691958003956,0.9899002942482148,0.9
+M7,M7 annual-smoothed ray-traced HG,annual_heating_kwh_pct_change,Heating,test,184,2,0.2035556359184029,0.3477534073729238,0.9837032132766764,0.9
+M7,M7 annual-smoothed ray-traced HG,annual_total_hvac_kwh_pct_change,Total HVAC,test,184,2,0.04759750897667811,0.061711816301015916,0.9903980573825133,0.9
+M7,M7 annual-smoothed ray-traced HG,peak_cooling_kw_pct_change,Peak cooling,test,184,2,0.07786940893321657,0.0962172618621075,0.985948406170333,0.9
+M7_top50_total,M7 + total-window top50,annual_cooling_kwh_pct_change,Cooling,test,211,2,0.05279304191781079,0.06800350228733178,0.9902117431588144,0.9
+M7_top50_total,M7 + total-window top50,annual_heating_kwh_pct_change,Heating,test,211,2,0.20743313863735943,0.3629300513691021,0.9822497262890781,0.9
+M7_top50_total,M7 + total-window top50,annual_total_hvac_kwh_pct_change,Total HVAC,test,211,2,0.04704620634112199,0.06161534259920617,0.9904280552317908,0.9
+M7_top50_total,M7 + total-window top50,peak_cooling_kw_pct_change,Peak cooling,test,211,2,0.0785561464883538,0.09973754527792868,0.984901390571252,0.9
+M7_top30_total,M7 + total-window top30,annual_cooling_kwh_pct_change,Cooling,test,211,2,0.05437681365707425,0.06971397543446363,0.9897131479315757,0.9
+M7_top30_total,M7 + total-window top30,annual_heating_kwh_pct_change,Heating,test,211,2,0.20868542450890404,0.38251598040956436,0.9802822043763912,0.8
+M7_top30_total,M7 + total-window top30,annual_total_hvac_kwh_pct_change,Total HVAC,test,211,2,0.04697499646638212,0.06130874932365818,0.9905230767757482,0.9
+M7_top30_total,M7 + total-window top30,peak_cooling_kw_pct_change,Peak cooling,test,211,2,0.07884035895293014,0.09902931379882914,0.9851150582350873,0.9
+M7_top50_south,M7 + south-window top50,annual_cooling_kwh_pct_change,Cooling,test,211,2,0.051659084503184315,0.06587904000712128,0.990813769884859,0.9
+M7_top50_south,M7 + south-window top50,annual_heating_kwh_pct_change,Heating,test,211,2,0.2140506919361331,0.36369672888856536,0.9821746533665394,0.9
+M7_top50_south,M7 + south-window top50,annual_total_hvac_kwh_pct_change,Total HVAC,test,211,2,0.047817940031909784,0.06221121071036286,0.990242023779109,0.9
+M7_top50_south,M7 + south-window top50,peak_cooling_kw_pct_change,Peak cooling,test,211,2,0.07871302803167286,0.09863921898150209,0.9852320963503801,0.9
+M7_top30_south,M7 + south-window top30,annual_cooling_kwh_pct_change,Cooling,test,211,2,0.05199013346067224,0.06623552262188867,0.9907140844190973,0.9
+M7_top30_south,M7 + south-window top30,annual_heating_kwh_pct_change,Heating,test,211,2,0.2040601144092223,0.33839647627968567,0.984568403531789,1.0
+M7_top30_south,M7 + south-window top30,annual_total_hvac_kwh_pct_change,Total HVAC,test,211,2,0.04746765635982908,0.06285233650561063,0.9900398632144006,0.9
+M7_top30_south,M7 + south-window top30,peak_cooling_kw_pct_change,Peak cooling,test,211,2,0.07819978933906833,0.09820921287241202,0.9853605735865857,0.9

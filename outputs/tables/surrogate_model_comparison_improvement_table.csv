@@ -1,0 +1,10 @@
+﻿model_id,model,feature_set,Cooling_RMSE_reduction_vs_M0_pct,Heating_RMSE_reduction_vs_M0_pct,Total HVAC_RMSE_reduction_vs_M0_pct,Peak cooling_RMSE_reduction_vs_M0_pct
+M0,Conventional layout descriptors,conventional_counts,0.0,0.0,0.0,0.0
+M1,Geometry-enhanced layout descriptors,layout_geometry,20.573163294590664,38.76314634905054,18.038177213824987,27.688557153188754
+M2,Fixed candidate-position encoding,position_vector,-64.3239637099169,-37.15470475453739,-63.23240483585059,-5.82266235253788
+M3,Static hypergraph descriptors,static_hypergraph_summary,11.451568222512794,22.72921533436917,13.508963405417864,12.075635181314293
+M4,Dynamic hypergraph descriptors,dynamic_hypergraph_summary,23.368985324843603,28.397937244338223,23.573004269768873,14.996928698591324
+M5,Conventional descriptors + static hypergraph,conventional_plus_static_hypergraph,25.18709677780317,39.17946197557638,22.292092758532757,21.59493404160215
+M6,Conventional descriptors + dynamic hypergraph,conventional_plus_dynamic_hypergraph,35.35456784541148,38.379102698882235,32.504827689218025,20.07323190943672
+M7,Geometric-potential dynamic hypergraph,geometry_plus_dynamic_hypergraph,42.60903165194877,58.70063089831441,38.20140355813674,35.82964430821857
+M8,Ray-traced dynamic hypergraph,raytrace_dynamic_hypergraph,46.699686773629715,66.15886816608077,44.91794113870618,52.53909471384011

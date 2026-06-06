@@ -1,0 +1,73 @@
+﻿layout_id,layout_name,window_perturbation_role,N_tree,target,target_label,energyplus_true,zero_pred,zero_error
+L0037,random_4_west_dominant_near_1,diagnostic_verification,4,annual_cooling_kwh_pct_change,Cooling,-1.9234980834505817,-1.86631512433216,0.0571829591184216
+L0037,random_4_west_dominant_near_1,diagnostic_verification,4,annual_heating_kwh_pct_change,Heating,4.271462284301269,4.120100391287711,-0.1513618930135578
+L0037,random_4_west_dominant_near_1,diagnostic_verification,4,annual_total_hvac_kwh_pct_change,Total HVAC,-1.807274366275381,-1.7538988110674418,0.0533755552079391
+L0037,random_4_west_dominant_near_1,diagnostic_verification,4,peak_cooling_kw_pct_change,Peak cooling,-2.0193290786798164,-1.9360642268084247,0.0832648518713916
+L0073,random_4_east_dominant_near_1,diagnostic_verification,4,annual_cooling_kwh_pct_change,Cooling,-1.899895904899196,-1.867351484048232,0.0325444208509642
+L0073,random_4_east_dominant_near_1,diagnostic_verification,4,annual_heating_kwh_pct_change,Heating,4.416428871426712,4.419278573194902,0.0028497017681896
+L0073,random_4_east_dominant_near_1,diagnostic_verification,4,annual_total_hvac_kwh_pct_change,Total HVAC,-1.7813952687673014,-1.7697827877507837,0.0116124810165176
+L0073,random_4_east_dominant_near_1,diagnostic_verification,4,peak_cooling_kw_pct_change,Peak cooling,-2.21033969849178,-2.198927836921862,0.0114118615699179
+L0139,random_4_balanced_mixed_1,diagnostic_verification,4,annual_cooling_kwh_pct_change,Cooling,-1.937324703253918,-2.017811781738552,-0.0804870784846341
+L0139,random_4_balanced_mixed_1,diagnostic_verification,4,annual_heating_kwh_pct_change,Heating,5.232702384607272,5.576555276056812,0.34385289144954
+L0139,random_4_balanced_mixed_1,diagnostic_verification,4,annual_total_hvac_kwh_pct_change,Total HVAC,-1.802807748999284,-1.89031621248126,-0.087508463481976
+L0139,random_4_balanced_mixed_1,diagnostic_verification,4,peak_cooling_kw_pct_change,Peak cooling,-1.7573189625886272,-1.8663861747220745,-0.1090672121334472
+L0163,random_8_west_dominant_near_1,diagnostic_verification,8,annual_cooling_kwh_pct_change,Cooling,-2.750852427642446,-2.6776343704149705,0.0732180572274754
+L0163,random_8_west_dominant_near_1,diagnostic_verification,8,annual_heating_kwh_pct_change,Heating,6.316071408145612,6.260486052409215,-0.0555853557363974
+L0163,random_8_west_dominant_near_1,diagnostic_verification,8,annual_total_hvac_kwh_pct_change,Total HVAC,-2.580747773377777,-2.511904912939273,0.068842860438504
+L0163,random_8_west_dominant_near_1,diagnostic_verification,8,peak_cooling_kw_pct_change,Peak cooling,-3.0519983995481703,-3.018992436435876,0.0330059631122945
+L0235,random_8_east_west_near_1,diagnostic_verification,8,annual_cooling_kwh_pct_change,Cooling,-2.606052418392262,-2.6104852832419203,-0.0044328648496581
+L0235,random_8_east_west_near_1,diagnostic_verification,8,annual_heating_kwh_pct_change,Heating,8.009702542170075,8.091057859345367,0.0813553171752925
+L0235,random_8_east_west_near_1,diagnostic_verification,8,annual_total_hvac_kwh_pct_change,Total HVAC,-2.4068901269657896,-2.406404273568191,0.0004858533975986
+L0235,random_8_east_west_near_1,diagnostic_verification,8,peak_cooling_kw_pct_change,Peak cooling,-2.3515531738017845,-2.285893526617608,0.0656596471841766
+L0277,random_8_south_limited_far_1,diagnostic_verification,8,annual_cooling_kwh_pct_change,Cooling,-2.2384207280522634,-2.273013640112252,-0.0345929120599883
+L0277,random_8_south_limited_far_1,diagnostic_verification,8,annual_heating_kwh_pct_change,Heating,6.019945990606676,6.217231786673332,0.197285796066656
+L0277,random_8_south_limited_far_1,diagnostic_verification,8,annual_total_hvac_kwh_pct_change,Total HVAC,-2.083485422439189,-2.117176218140834,-0.033690795701645
+L0277,random_8_south_limited_far_1,diagnostic_verification,8,peak_cooling_kw_pct_change,Peak cooling,-2.397445852736172,-2.4020033379227628,-0.0045574851865906
+L0331,random_12_east_dominant_far_1,diagnostic_verification,12,annual_cooling_kwh_pct_change,Cooling,-2.820276616982941,-2.785619489377284,0.0346571276056568
+L0331,random_12_east_dominant_far_1,diagnostic_verification,12,annual_heating_kwh_pct_change,Heating,7.63490570645801,7.561864041225724,-0.073041665232286
+L0331,random_12_east_dominant_far_1,diagnostic_verification,12,annual_total_hvac_kwh_pct_change,Total HVAC,-2.624126830504854,-2.57182463069097,0.0523021998138841
+L0331,random_12_east_dominant_far_1,diagnostic_verification,12,peak_cooling_kw_pct_change,Peak cooling,-3.0706572479243537,-3.045423792012055,0.0252334559122986
+L0343,random_12_south_west_near_1,diagnostic_verification,12,annual_cooling_kwh_pct_change,Cooling,-3.841903851300694,-3.818085531720609,0.0238183195800849
+L0343,random_12_south_west_near_1,diagnostic_verification,12,annual_heating_kwh_pct_change,Heating,16.56825944609283,17.207391174262604,0.6391317281697724
+L0343,random_12_south_west_near_1,diagnostic_verification,12,annual_total_hvac_kwh_pct_change,Total HVAC,-3.4589885611683755,-3.446194162022905,0.0127943991454704
+L0343,random_12_south_west_near_1,diagnostic_verification,12,peak_cooling_kw_pct_change,Peak cooling,-3.16898939615614,-3.194582781081149,-0.0255933849250089
+L0391,random_12_balanced_mixed_1,diagnostic_verification,12,annual_cooling_kwh_pct_change,Cooling,-3.767161136710848,-3.863115090399407,-0.0959539536885589
+L0391,random_12_balanced_mixed_1,diagnostic_verification,12,annual_heating_kwh_pct_change,Heating,10.177528763821744,11.67182253398956,1.4942937701678165
+L0391,random_12_balanced_mixed_1,diagnostic_verification,12,annual_total_hvac_kwh_pct_change,Total HVAC,-3.505544661562436,-3.5186967325613034,-0.0131520709988675
+L0391,random_12_balanced_mixed_1,diagnostic_verification,12,peak_cooling_kw_pct_change,Peak cooling,-4.337315775658697,-4.149797328345008,0.187518447313689
+L0415,random_16_west_dominant_near_1,diagnostic_verification,16,annual_cooling_kwh_pct_change,Cooling,-4.197877742418523,-4.287156585695699,-0.0892788432771753
+L0415,random_16_west_dominant_near_1,diagnostic_verification,16,annual_heating_kwh_pct_change,Heating,17.97343537317054,18.500327810723043,0.5268924375525046
+L0415,random_16_west_dominant_near_1,diagnostic_verification,16,annual_total_hvac_kwh_pct_change,Total HVAC,-3.781921501864858,-3.8549925973545993,-0.0730710954897411
+L0415,random_16_west_dominant_near_1,diagnostic_verification,16,peak_cooling_kw_pct_change,Peak cooling,-3.584904857877072,-3.5344651325053325,0.0504397253717394
+L0499,random_16_east_west_mixed_1,diagnostic_verification,16,annual_cooling_kwh_pct_change,Cooling,-3.466850899842388,-3.4812808088114857,-0.0144299089690975
+L0499,random_16_east_west_mixed_1,diagnostic_verification,16,annual_heating_kwh_pct_change,Heating,9.502701424477342,9.290750307853102,-0.21195111662424
+L0499,random_16_east_west_mixed_1,diagnostic_verification,16,annual_total_hvac_kwh_pct_change,Total HVAC,-3.2235289911054994,-3.2269723585985783,-0.0034433674930789
+L0499,random_16_east_west_mixed_1,diagnostic_verification,16,peak_cooling_kw_pct_change,Peak cooling,-4.19484434259039,-4.116081567963036,0.0787627746273536
+L0529,random_16_south_limited_far_1,diagnostic_verification,16,annual_cooling_kwh_pct_change,Cooling,-3.0782345256479524,-3.043673751090285,0.0345607745576672
+L0529,random_16_south_limited_far_1,diagnostic_verification,16,annual_heating_kwh_pct_change,Heating,8.926312736535248,8.412669544305109,-0.5136431922301394
+L0529,random_16_south_limited_far_1,diagnostic_verification,16,annual_total_hvac_kwh_pct_change,Total HVAC,-2.853017087118536,-2.837481956032057,0.0155351310864788
+L0529,random_16_south_limited_far_1,diagnostic_verification,16,peak_cooling_kw_pct_change,Peak cooling,-3.200757451450141,-3.152314083221248,0.0484433682288933
+O000219,opt_4_south_dominant_near_039,Low-tree efficient,4,annual_cooling_kwh_pct_change,Cooling,-2.60667097685537,-2.78600249442105,-0.17933151756568
+O000219,opt_4_south_dominant_near_039,Low-tree efficient,4,annual_heating_kwh_pct_change,Heating,7.717367382600125,7.947724581015315,0.2303571984151897
+O000219,opt_4_south_dominant_near_039,Low-tree efficient,4,annual_total_hvac_kwh_pct_change,Total HVAC,-2.412981583676779,-2.5732095681299185,-0.1602279844531393
+O000219,opt_4_south_dominant_near_039,Low-tree efficient,4,peak_cooling_kw_pct_change,Peak cooling,-2.4650309520999243,-2.584202704322412,-0.1191717522224875
+O000752,opt_4_east_west_near_032,Peak/tree efficient,4,annual_cooling_kwh_pct_change,Cooling,-2.54296357749656,-2.5591643229986745,-0.0162007455021142
+O000752,opt_4_east_west_near_032,Peak/tree efficient,4,annual_heating_kwh_pct_change,Heating,6.337086712291199,6.3729834984857305,0.0358967861945318
+O000752,opt_4_east_west_near_032,Peak/tree efficient,4,annual_total_hvac_kwh_pct_change,Total HVAC,-2.376364859810746,-2.3795916745404706,-0.0032268147297247
+O000752,opt_4_east_west_near_032,Peak/tree efficient,4,peak_cooling_kw_pct_change,Peak cooling,-2.801705701274782,-3.237792022954724,-0.4360863216799422
+O001142,opt_4_south_limited_far_002,Heating-preserving,4,annual_cooling_kwh_pct_change,Cooling,-1.7249433791515394,-1.7257418434647704,-0.000798464313231
+O001142,opt_4_south_limited_far_002,Heating-preserving,4,annual_heating_kwh_pct_change,Heating,3.7333312690595455,3.8682815112336697,0.1349502421741242
+O001142,opt_4_south_limited_far_002,Heating-preserving,4,annual_total_hvac_kwh_pct_change,Total HVAC,-1.6225406305753631,-1.632099586823831,-0.0095589562484679
+O001142,opt_4_south_limited_far_002,Heating-preserving,4,peak_cooling_kw_pct_change,Peak cooling,-1.805813149127618,-1.808852738264252,-0.0030395891366337
+O001650,opt_8_east_dominant_near_030,Cost-balanced,8,annual_cooling_kwh_pct_change,Cooling,-3.237705642121151,-3.308929850568937,-0.0712242084477861
+O001650,opt_8_east_dominant_near_030,Cost-balanced,8,annual_heating_kwh_pct_change,Heating,6.269282198911616,6.2979305326242745,0.0286483337126588
+O001650,opt_8_east_dominant_near_030,Cost-balanced,8,annual_total_hvac_kwh_pct_change,Total HVAC,-3.0593449423859145,-3.1355536720199457,-0.0762087296340312
+O001650,opt_8_east_dominant_near_030,Cost-balanced,8,peak_cooling_kw_pct_change,Peak cooling,-4.235766441752896,-4.560903842849887,-0.3251374010969909
+O003789,opt_16_west_dominant_near_009,Total optimum,16,annual_cooling_kwh_pct_change,Cooling,-5.006278891105009,-4.84331976508915,0.1629591260158589
+O003789,opt_16_west_dominant_near_009,Total optimum,16,annual_heating_kwh_pct_change,Heating,16.815494453548162,15.881884051028909,-0.9336104025192532
+O003789,opt_16_west_dominant_near_009,Total optimum,16,annual_total_hvac_kwh_pct_change,Total HVAC,-4.596880369901771,-4.453218645643205,0.1436617242585658
+O003789,opt_16_west_dominant_near_009,Total optimum,16,peak_cooling_kw_pct_change,Peak cooling,-5.268566173595449,-5.25804458322523,0.0105215903702191
+O004558,opt_16_east_west_near_058,Peak optimum,16,annual_cooling_kwh_pct_change,Cooling,-4.64955708467258,-4.723603597074629,-0.0740465124020488
+O004558,opt_16_east_west_near_058,Peak optimum,16,annual_heating_kwh_pct_change,Heating,12.450690378878225,12.806102936659446,0.3554125577812215
+O004558,opt_16_east_west_near_058,Peak optimum,16,annual_total_hvac_kwh_pct_change,Total HVAC,-4.328739160610387,-4.387395111856828,-0.0586559512464415
+O004558,opt_16_east_west_near_058,Peak optimum,16,peak_cooling_kw_pct_change,Peak cooling,-5.660540371376144,-5.4731734332309205,0.1873669381452236

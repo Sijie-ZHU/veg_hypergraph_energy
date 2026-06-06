@@ -1,0 +1,41 @@
+﻿parameter,value
+modified_objects_or_surfaces,190
+conditioned_zones,15
+target_wwr,0.4
+original_whole_building_wwr,0.32999549678739376
+final_whole_building_wwr,0.39999999999999974
+final_window_parent_wall_wwr,0.5777777777777777
+modular_window_count,78
+window_parent_wall_area_m2,1369.1552601599997
+target_wwr_basis,whole facade area by cardinal orientation
+windows_outside_parent_before,
+windows_outside_parent_after,0
+total_exterior_wall_area_m2,1977.6687091200006
+facade_wall_area_south_m2,593.3020392
+facade_wall_area_east_m2,395.53231536000004
+facade_wall_area_west_m2,395.53231536000004
+facade_wall_area_north_m2,593.3020392
+final_south_facade_wwr,0.39999999999999986
+final_east_facade_wwr,0.4000000000000001
+final_west_facade_wwr,0.40000000000000013
+final_north_facade_wwr,0.39999999999999997
+effective_south_window_parent_wwr,0.5777777777777776
+effective_east_window_parent_wwr,0.5777777777777782
+effective_west_window_parent_wwr,0.5777777777777783
+effective_north_window_parent_wwr,0.5777777777777777
+epw_location,"Nanjing, JS, CHN"
+epw_latitude,31.9316
+epw_longitude,118.8996
+epw_timezone,8.0
+epw_elevation,14.9
+heating_design_db,-4.0
+cooling_design_db,35.0
+cooling_design_wb,21.35280038179899
+removed_daylighting_objects,36
+solar_distribution,FullExterior
+thermostat_schedule,GB 55015-2021 Table C.0.6-2 office/school
+people_schedule,GB 55015-2021 Appendix C.0.6 office/school
+lighting_schedule,GB 55015-2021 Appendix C.0.6 office/school
+equipment_schedule,GB 55015-2021 Appendix C.0.6 office/school
+outdoor_air_schedule,GB 55015-2021 Appendix C.0.6 office/school
+cooling_no_cooling_setpoint_c,50.0
